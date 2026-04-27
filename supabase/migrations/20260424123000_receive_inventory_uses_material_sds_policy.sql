@@ -1,0 +1,1 @@
+-- Receive inventory SDS policy update split into one-statement migrations for local Supabase replay compatibility.

@@ -1,0 +1,205 @@
+@import "mafs/core.css";
+@import "mafs/font.css";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom Utilities (Ported from old CSS if needed, but keeping it clean) */
+@layer utilities {
+  .text-h1 {
+    @apply text-3xl font-bold text-gray-900;
+  }
+
+  .text-h2 {
+    @apply text-2xl font-semibold text-gray-900;
+  }
+
+  .text-h3 {
+    @apply text-xl font-semibold text-gray-900;
+  }
+
+  .text-sub {
+    @apply text-sm text-gray-500 mt-1;
+  }
+
+  /* Layout Helpers needed for existing components */
+  .app-shell {
+    @apply flex min-h-screen bg-gray-50;
+  }
+
+  .sidebar {
+    @apply w-[240px] fixed top-0 bottom-0 left-0 bg-white border-r border-gray-200 z-50 flex flex-col;
+  }
+
+  .main-wrapper {
+    @apply flex-1 ml-[240px] flex flex-col min-w-0;
+  }
+
+  .topbar {
+    @apply h-16 bg-white border-b border-gray-200 sticky top-0 z-40 px-6 flex items-center;
+  }
+
+  .content-area {
+    @apply p-8 w-full max-w-7xl mx-auto;
+  }
+
+  @media (max-width: 768px) {
+    .app-shell {
+      @apply block;
+    }
+
+    .sidebar {
+      @apply sticky top-0 w-full h-16 min-h-0 overflow-hidden border-r-0 border-b;
+    }
+
+    .sidebar > div:not(:first-child) {
+      display: none;
+    }
+
+    .main-wrapper {
+      @apply ml-0;
+    }
+
+    .topbar {
+      @apply px-4;
+    }
+
+    .content-area {
+      @apply max-w-none overflow-x-hidden p-4;
+    }
+  }
+
+  /* Legacy Class Support (to prevent UI breaking immediately) */
+  .card {
+    @apply bg-white border border-gray-200 rounded-lg shadow-sm mb-6 overflow-hidden;
+  }
+
+  .btn {
+    @apply inline-flex items-center gap-2 px-4 py-2 rounded-md font-medium text-sm transition-colors cursor-pointer;
+  }
+
+  .btn-primary {
+    @apply bg-indigo-600 text-white hover:bg-indigo-700;
+  }
+
+  .btn-secondary {
+    @apply bg-white border border-gray-200 text-gray-700 hover:bg-gray-50;
+  }
+
+  .input {
+    @apply block w-full px-3 py-2 rounded-md border border-gray-200 bg-white text-gray-900 focus:outline-none focus:ring-2 focus:ring-indigo-100 focus:border-indigo-600 sm:text-sm;
+  }
+
+  /* Animation Utilities */
+  .animate-fade-in {
+    @apply animate-[fadeIn_0.3s_ease-out];
+  }
+
+  /* Badge Components */
+  .badge {
+    @apply inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold border transition-colors;
+  }
+
+  .badge-neutral {
+    @apply bg-gray-100 text-gray-800 border-gray-200;
+  }
+
+  .badge-warning {
+    @apply bg-amber-100 text-amber-800 border-amber-200;
+  }
+
+  .badge-success {
+    @apply bg-emerald-100 text-emerald-800 border-emerald-200;
+  }
+
+  .badge-danger {
+    @apply bg-red-100 text-red-800 border-red-200;
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(5px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes border-beam {
+  100% {
+    offset-distance: 100%;
+  }
+}
+
+
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 0 0% 3.9%;
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 3.9%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 3.9%;
+    --primary: 0 0% 9%;
+    --primary-foreground: 0 0% 98%;
+    --secondary: 0 0% 96.1%;
+    --secondary-foreground: 0 0% 9%;
+    --muted: 0 0% 96.1%;
+    --muted-foreground: 0 0% 45.1%;
+    --accent: 0 0% 96.1%;
+    --accent-foreground: 0 0% 9%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 0 0% 89.8%;
+    --input: 0 0% 89.8%;
+    --ring: 0 0% 3.9%;
+    --chart-1: 12 76% 61%;
+    --chart-2: 173 58% 39%;
+    --chart-3: 197 37% 24%;
+    --chart-4: 43 74% 66%;
+    --chart-5: 27 87% 67%;
+    --radius: 0.5rem;
+  }
+  .dark {
+    --background: 0 0% 3.9%;
+    --foreground: 0 0% 98%;
+    --card: 0 0% 3.9%;
+    --card-foreground: 0 0% 98%;
+    --popover: 0 0% 3.9%;
+    --popover-foreground: 0 0% 98%;
+    --primary: 0 0% 98%;
+    --primary-foreground: 0 0% 9%;
+    --secondary: 0 0% 14.9%;
+    --secondary-foreground: 0 0% 98%;
+    --muted: 0 0% 14.9%;
+    --muted-foreground: 0 0% 63.9%;
+    --accent: 0 0% 14.9%;
+    --accent-foreground: 0 0% 98%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 0 0% 14.9%;
+    --input: 0 0% 14.9%;
+    --ring: 0 0% 83.1%;
+    --chart-1: 220 70% 50%;
+    --chart-2: 160 60% 45%;
+    --chart-3: 30 80% 55%;
+    --chart-4: 280 65% 60%;
+    --chart-5: 340 75% 55%;
+  }
+}
+
+
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}

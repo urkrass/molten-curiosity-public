@@ -1,0 +1,1 @@
+-- Container-first inventory operations are split into one-RPC-per-file migrations for local Supabase replay compatibility.

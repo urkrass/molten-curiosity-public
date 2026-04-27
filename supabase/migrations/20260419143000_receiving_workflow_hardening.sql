@@ -1,0 +1,1 @@
+-- Receiving workflow hardening functions are split into one-statement migrations for local Supabase replay compatibility.

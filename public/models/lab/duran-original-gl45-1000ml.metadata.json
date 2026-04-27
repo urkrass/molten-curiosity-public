@@ -1,0 +1,136 @@
+{
+  "id": "duran-original-gl45-1000ml",
+  "manufacturer": "DWK Life Sciences",
+  "model": "DURAN Original GL 45 Laboratory Bottle",
+  "nominalCapacityMl": 1000,
+  "brimCapacityMl": 1150,
+  "dimensions": {
+    "heightMm": 230,
+    "bottleHeightMm": 205,
+    "diameterMm": 101,
+    "thread": "GL 45"
+  },
+  "source": {
+    "label": "DWK DURAN Original GL 45 Laboratory Bottle 1000 mL",
+    "url": "https://www.dwk.com/na/duran-original-gl-45-laboratory-bottle-clear-with-screw-cap-and-pouring-ring-pp-blue-1000-ml-218015455"
+  },
+  "meshNames": {
+    "glassOuter": "glass_outer",
+    "glassInnerReference": "glass_inner_reference",
+    "cap": "cap",
+    "pouringRing": "pouring_ring",
+    "liquidVolume": "liquid_volume",
+    "graduationSurface": "graduation_surface"
+  },
+  "materialNames": {
+    "glass": "duran_clear_borosilicate",
+    "cap": "gl45_cap_gray",
+    "capSeal": "gl45_cap_black_rim",
+    "pouringRing": "pouring_ring_clear",
+    "graduations": "white_enamel_graduations",
+    "liquid": "waste_liquid_preview"
+  },
+  "innerProfileMm": [
+    {
+      "yMm": 8,
+      "radiusMm": 20.805
+    },
+    {
+      "yMm": 12,
+      "radiusMm": 39.53
+    },
+    {
+      "yMm": 22,
+      "radiusMm": 48.373
+    },
+    {
+      "yMm": 132,
+      "radiusMm": 48.373
+    },
+    {
+      "yMm": 150,
+      "radiusMm": 44.732
+    },
+    {
+      "yMm": 168,
+      "radiusMm": 31.208
+    },
+    {
+      "yMm": 196,
+      "radiusMm": 22.366
+    }
+  ],
+  "graduations": [
+    {
+      "volumeMl": 250,
+      "label": "250",
+      "major": true,
+      "heightMm": 46.12
+    },
+    {
+      "volumeMl": 375,
+      "major": false,
+      "heightMm": 63.124
+    },
+    {
+      "volumeMl": 500,
+      "label": "500",
+      "major": true,
+      "heightMm": 80.128
+    },
+    {
+      "volumeMl": 625,
+      "major": false,
+      "heightMm": 97.133
+    },
+    {
+      "volumeMl": 750,
+      "label": "750",
+      "major": true,
+      "heightMm": 114.137
+    },
+    {
+      "volumeMl": 875,
+      "major": false,
+      "heightMm": 131.141
+    },
+    {
+      "volumeMl": 1000,
+      "label": "1000 mL",
+      "major": true,
+      "heightMm": 149.378
+    }
+  ],
+  "volumeHeightLookup": [
+    {
+      "volumeMl": 0,
+      "heightMm": 8,
+      "radiusMm": 20.805
+    },
+    {
+      "volumeMl": 250,
+      "heightMm": 46.12,
+      "radiusMm": 48.373
+    },
+    {
+      "volumeMl": 500,
+      "heightMm": 80.128,
+      "radiusMm": 48.373
+    },
+    {
+      "volumeMl": 750,
+      "heightMm": 114.137,
+      "radiusMm": 48.373
+    },
+    {
+      "volumeMl": 1000,
+      "heightMm": 149.378,
+      "radiusMm": 44.858
+    },
+    {
+      "volumeMl": 1150,
+      "heightMm": 196,
+      "radiusMm": 22.366
+    }
+  ]
+}

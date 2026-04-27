@@ -1,0 +1,1231 @@
+{
+    "nav": {
+        "menu_main": "Asosiy Menyu",
+        "menu_compliance": "Muvofiqlik",
+        "menu_management": "Boshqaruv",
+        "menu_lifecycle": "Materiallar hayotiy sikli",
+        "menu_lab_education": "Laboratoriya va ta'lim",
+        "menu_compliance_safety": "Muvofiqlik va xavfsizlik",
+        "menu_people_admin": "Xodimlar va administratsiya",
+        "dashboard": "Boshqaruv",
+        "analytics": "Hisobotlar",
+        "inventory": "Inventar",
+        "training": "Trening",
+        "onboarding": "Onboarding",
+        "incidents": "Hodisalar",
+        "storeroom": "Omborxona",
+        "curriculum": "O'quv reja",
+        "safety": "Xavfsizlik Habi",
+        "learning": "O'quv markazi",
+        "settings": "Sozlamalar",
+        "logout": "Chiqish"
+    },
+    "sds": {
+        "missing": "SDS yo'q",
+        "outdated": "Eskirgan",
+        "present": "Amaldagi"
+    },
+    "header": {
+        "search_placeholder": "Qidirish...",
+        "notifications": {
+            "title": "Bildirishnomalar",
+            "alerts": "ogohlantirish",
+            "low_stock": "Kam qolgan:",
+            "remaining": "qoldi",
+            "empty": "Yangi bildirishnomalar yo'q",
+            "view_inventory": "Inventarni ko'rish"
+        }
+    },
+    "command_palette": {
+        "placeholder": "Qidirish: reagentlar, partiyalar, lokatsiyalar, SDS, chiqindilar",
+        "open": "Buyruqlar palitrasini ochish",
+        "quick_actions": "Tezkor amallar",
+        "pin": "Qadalgan",
+        "unpin": "Qadashni olib tashlash",
+        "labels": {
+            "context": "Kontekst",
+            "item": "Reagent",
+            "location": "Lokatsiya",
+            "sds": "Xavfsizlik pasporti",
+            "waste_entry": "Chiqindi yozuvi"
+        },
+        "sections": {
+            "actions": "Amallar",
+            "pinned": "Qadalganlar",
+            "recent": "So'nggi",
+            "items": "Reagentlar",
+            "lots": "Partiyalar",
+            "locations": "Lokatsiyalar",
+            "sds": "SDS",
+            "waste": "Chiqindi yozuvlari"
+        },
+        "actions": {
+            "receive": "Qabul qilish",
+            "receive_desc": "Yangi yetkazib berishni qabul qilish va yorliq chop etish",
+            "receive_desc_item": "{{name}} uchun qabul qilish",
+            "move": "Ko'chirish",
+            "move_desc": "Inventarni lokatsiyalar orasida ko'chirish",
+            "move_desc_lot": "{{lot}} partiyasini ko'chirish",
+            "consume": "Sarflash",
+            "consume_desc": "Partiya bo'yicha sarfni qayd etish",
+            "consume_desc_lot": "{{lot}} partiyasini sarflash",
+            "print_label": "Yorliq chop etish",
+            "print_label_desc": "Qabul yorliqlarini chop etish",
+            "print_label_desc_lot": "Partiya yorlig'ini qayta chop etish",
+            "create_waste": "Chiqindi yaratish",
+            "create_waste_desc": "Chiqindi yozuvini qo'shish",
+            "create_waste_desc_container": "{{container}} ga yozuv qo'shish",
+            "stocktake": "Inventarizatsiya",
+            "stocktake_desc": "Inventar hisobotlarini ochish",
+            "report_incident": "Hodisa haqida xabar",
+            "report_incident_desc": "Hodisa hisobotini boshlash"
+        },
+        "empty": "Hech narsa topilmadi.",
+        "searching": "Partiyalar qidirilmoqda..."
+    },
+    "safety": {
+        "tabs": {
+            "overview": "Umumiy ko'rinish",
+            "waste_log": "Chiqindilar jurnali",
+            "sds_library": "SDS Kutubxonasi"
+        },
+        "title": "Xavfsizlik Habi",
+        "subtitle": "Kimyoviy muvofiqlik va xavfli chiqindilarni boshqarish.",
+        "log_waste_button": "Chiqindilarni ro'yxatga olish",
+        "alerts_title": "Saqlash mosligi haqida ogohlantirishlar",
+        "high_risk": "Yuqori xavf",
+        "incompatible_items": "Mos kelmaydigan buyumlar topildi:",
+        "and_more": "...va boshqalar",
+        "sds_library": {
+            "title": "Markazlashtirilgan SDS Kutubxonasi",
+            "search_placeholder": "Kimyoviy nomi bo'yicha qidirish...",
+            "status": "Holat",
+            "item": "Nomi",
+            "actions": "Amallar",
+            "view": "SDS Ko'rish",
+            "missing": "SDS Yo'q",
+            "upload": "Yuklash",
+            "category": "Kategoriya",
+            "location": "Joylashuv"
+        },
+        "all_clear": {
+            "title": "Hammasi joyida!",
+            "message": "Saqlash bo'yicha muammolar aniqlanmadi."
+        },
+        "waste_log": {
+            "title": "Xavfli Chiqindilar Jurnali",
+            "date": "Sana",
+            "waste_stream": "Chiqindi oqimi",
+            "amount": "Miqdor",
+            "user": "Foydalanuvchi",
+            "notes": "Izohlar"
+        },
+        "reference_matrix": "Ma'lumotnoma: O'zaro ta'sir matritsasi",
+        "do_not_store_with": "Birga saqlamang:",
+        "modal": {
+            "title": "Xavfli chiqindilarni ro'yxatga olish",
+            "waste_type": "Chiqindi turi",
+            "select_stream": "Oqimni tanlang...",
+            "amount": "Miqdor",
+            "unit": "Birlik",
+            "notes": "Izohlar",
+            "notes_placeholder": "Tarkibi, konsentratsiyasi va h.k.",
+            "cancel": "Bekor qilish",
+            "submit": "Log saqlash"
+        }
+    },
+    "settings": {
+        "title": "Hisob sozlamalari",
+        "back": "Orqaga",
+        "active_status": "Faol",
+        "preferences": "Afzalliklar",
+        "dark_mode": "Tungi rejim",
+        "dark_mode_desc": "Ilova ko'rinishini sozlash",
+        "language": "Til",
+        "language_desc": "Afzal interfeys tilini tanlang",
+        "notifications": "Bildirishnomalar",
+        "email_alerts": "Email xabarnomalar",
+        "email_alerts_desc": "Haftalik inventarizatsiya xulosalarini olish",
+        "push_notifications": "Kam qolgan tovarlar haqida bildirishnoma",
+        "push_notifications_desc": "Tovarlar tugayotganda darhol xabarlar oling",
+        "login_prompt": "Sozlamalarni ko'rish uchun tizimga kiring."
+    },
+    "curriculum": {
+        "title": "O'quv rejasining tayyorgarligi",
+        "subtitle": "Materiallar mavjudligiga qarab tajribalarni rejalashtiring.",
+        "class_size": "Sinf hajmi",
+        "experiments": "Tajribalar",
+        "partial": "Qisman",
+        "module_not_found": "Modul topilmadi",
+        "grade": "Sinf",
+        "simulating": "<1>{{size}}</1> o'quvchi uchun simulyatsiya",
+        "plan": {
+            "title": "Modul rejasi",
+            "description": "Qamrovni hisoblash uchun sana va sinf hajmini belgilang.",
+            "planned_for": "Rejalashtirilgan",
+            "not_scheduled": "Rejalashtirilmagan",
+            "date": "Sana",
+            "class_size": "Sinf hajmi",
+            "notes": "Izohlar",
+            "notes_placeholder": "Tayyorgarlik yoki xavfsizlik uchun izohlar.",
+            "save": "Rejani saqlash",
+            "saved": "Modul rejasi saqlandi.",
+            "coverage_label": "Qamrov"
+        },
+        "material_requirements": "Kerakli materiallar",
+        "ready": "Tayyor",
+        "missing": "Yetishmayapti",
+        "no_requirements": "Ushbu modul uchun talablar belgilanmagan.",
+        "table": {
+            "experiment": "Tajriba",
+            "item_required": "Kerakli buyum",
+            "required": "Kerak",
+            "available": "Mavjud",
+            "expiry": "Muddat",
+            "status": "Holat",
+            "unknown_item": "Noma'lum buyum",
+            "unknown_loc": "Noma'lum",
+            "loc_prefix": "Joy: "
+        },
+        "coverage": {
+            "no_expiry": "Muddatsiz",
+            "lots_count": "{{count}} lot",
+            "lots_count_other": "{{count}} lot",
+            "unit_mismatch": "Birlik mos emas",
+            "expired_lots": "{{count}} muddati o'tgan lot",
+            "expired_lots_other": "{{count}} muddati o'tgan lot",
+            "expiring_soon": "Yaqin orada tugaydi ({{count}})",
+            "expiring_soon_other": "Yaqin orada tugaydi ({{count}})",
+            "hazard": "Xavf",
+            "prep": "Tayyorgarlik"
+        },
+        "prep_list": {
+            "title": "Tayyorgarlik ro'yxati",
+            "empty": "Tayyorgarlik talab qilinmaydi.",
+            "order": "Buyurtma",
+            "move": "Ko'chirish",
+            "aliquot": "Aliquot",
+            "none": "Yo'q",
+            "move_from": "Qayerdan: {{from}}",
+            "move_to": "Qayerga: {{to}}",
+            "aliquot_hint": "{{location}} dan aliquot qilish"
+        },
+        "manual": {
+            "title": "Tajriba Qo'llanmasi",
+            "protocol": "Protokol",
+            "no_protocol": "Protokol belgilanmagan.",
+            "visual_aids": "Ko'rgazmali qurollar",
+            "figure_1": "1-rasm: O'rnatish sxemasi",
+            "figure_2": "2-rasm: Kutilayotgan natijalar",
+            "ramp": "RAMP Xavfsizlik Baholash",
+            "recognize": "Xavflarni Aniqla",
+            "assess": "Xavflarni Bahola",
+            "minimize": "Xavflarni Kamaytir",
+            "prepare": "FV ga Tayyorlan",
+            "no_hazards": "Maxsus xavflar aniqlanmagan.",
+            "risk_incomplete": "Xavfni baholash tugallanmagan.",
+            "standard_safety": "Standart laboratoriya xavfsizligiga rioya qiling.",
+            "standard_emergency": "Standart FV protokollari qo'llaniladi."
+        }
+    },
+    "emergency": {
+        "title": "Favqulodda markaz",
+        "subtitle": "Laboratoriya favqulodda holatlarida tezkor harakatlar va kontaktlar.",
+        "log_incident": "Hodisani qayd etish",
+        "view_protocol": "Protokolni ko'rish",
+        "close_protocol": "Protokolni yopish",
+        "snapshot": {
+            "open_incidents": "Ochiq hodisalar",
+            "incident_desc": "Ko'rib chiqish va javob talab qiladi.",
+            "critical_protocols": "Kritik protokollar",
+            "protocol_desc": "Yuqori xavfli stsenariylar tayyor.",
+            "priority_contacts": "Ustuvor kontaktlar",
+            "contacts_desc": "Mas'ullar aloqada.",
+            "sds_coverage": "SDS qamrovi",
+            "missing_sds": "{{count}} ta SDS yo'q"
+        },
+        "decision": {
+            "title": "Qaror paneli",
+            "subtitle": "Javobni boshqarish uchun stsenariyni tanlang.",
+            "time_hint": "Dastlabki 3 daqiqa muhim.",
+            "key_decisions": "Asosiy qarorlar",
+            "steps": "Stsenariy bosqichlari",
+            "contacts": "Qaror qabul qiluvchilar",
+            "priority": "Ustuvor {{value}}",
+            "no_contacts": "Mas'ullar ro'yxati yo'q.",
+            "contact_hint": "Avval 1-2 ustuvor kontaktlardan foydalaning."
+        },
+        "protocols": {
+            "title": "Kritik protokollar",
+            "fire": {
+                "title": "Yong'in",
+                "description": "Yong'in va tutun bo'yicha tartib",
+                "steps": [
+                    { "cmd": "SIGNAL", "desc": "Signal bering va xodimlarni ogohlantiring." },
+                    { "cmd": "EVAKUATSIYA", "desc": "O'quvchilarni xavfsiz joyga olib chiqing." },
+                    { "cmd": "O'CHIRISH", "desc": "Faqat tayyorgarlik bo'lsa o'chiring." },
+                    { "cmd": "HISOB", "desc": "Barcha o'quvchilarni tekshiring." }
+                ]
+            },
+            "spill": {
+                "title": "Kimyoviy to'kilish",
+                "description": "Izolyatsiya va tozalash",
+                "steps": [
+                    { "cmd": "AJRAT", "desc": "Hududni bo'shating va cheklang." },
+                    { "cmd": "ANIQLA", "desc": "Modda va xavfni aniqlang." },
+                    { "cmd": "CHEGARALA", "desc": "To'kilish to'plami bilan cheklang." },
+                    { "cmd": "QAYD", "desc": "To'kilishni va yo'q qilishni yozing." }
+                ]
+            },
+            "chemical_burn": {
+                "title": "Kimyoviy kuyish",
+                "description": "Darhol javob",
+                "steps": [
+                    { "cmd": "YUVISH", "desc": "15 daqiqa davomida suv bilan yuvish." },
+                    { "cmd": "OLISH", "desc": "Iflos kiyimni yechish." },
+                    { "cmd": "YORDAM", "desc": "Tibbiy yordam chaqirish." }
+                ]
+            },
+            "shock": {
+                "title": "Elektr zarbasi",
+                "description": "Quvvatni o'chirish va yordam",
+                "steps": [
+                    { "cmd": "O'CHIR", "desc": "Quvvatni manbadan o'chiring." },
+                    { "cmd": "AJRAT", "desc": "O'tkazmaydigan buyum ishlating." },
+                    { "cmd": "TEKSHIR", "desc": "Nafas va pulsni tekshiring." },
+                    { "cmd": "QO'NG'IROQ", "desc": "Tez yordamga murojaat qiling." }
+                ]
+            },
+            "trauma": {
+                "title": "Jarohat / birinchi yordam",
+                "description": "Jarohatlar va kuyishlar",
+                "steps": [
+                    { "cmd": "BARQAROR", "desc": "Qon ketishini to'xtating." },
+                    { "cmd": "HIMOYA", "desc": "Qo'lqop va himoya ishlating." },
+                    { "cmd": "QAYD", "desc": "Jarohat va harakatlarni yozing." }
+                ]
+            }
+        },
+        "contacts": {
+            "general": "Umumiy (112)",
+            "fire": "Yong'in xizmati",
+            "medical": "Tez yordam",
+            "police": "Politsiya",
+            "gas": "Gaz xizmati",
+            "security": "Kampus xavfsizligi"
+        },
+        "sds": {
+            "title": "SDS tezkor kirish",
+            "search_title": "Xavfsizlik pasportini topish",
+            "search_hint": "Modda nomi bo'yicha qidiring.",
+            "search_placeholder": "Nom bo'yicha qidirish...",
+            "empty": "SDS topilmadi.",
+            "view": "SDS ochish",
+            "missing": "SDS yo'q"
+        }
+    },
+    "incidents": {
+        "title": "Hodisalar",
+        "subtitle": "Xavfsizlik hodisalarini va choralarni qayd eting.",
+        "actions": {
+            "report": "Hodisani qayd etish",
+            "export_csv": "CSV eksport",
+            "export_pdf": "PDF eksport",
+            "submit": "Yuborish",
+            "saving": "Saqlanmoqda...",
+            "created": "Hodisa qayd etildi"
+        },
+        "filters": {
+            "status": "Holat",
+            "type": "Turi",
+            "severity": "Daraja",
+            "location": "Joy",
+            "all": "Barchasi",
+            "all_locations": "Barcha joylar"
+        },
+        "status": {
+            "open": "Ochiq",
+            "under_review": "Ko'rib chiqilmoqda",
+            "closed": "Yopiq"
+        },
+        "severity": {
+            "low": "Past",
+            "medium": "O'rtacha",
+            "high": "Yuqori",
+            "critical": "Kritik"
+        },
+        "types": {
+            "chemical_spill": "Kimyoviy to'kilish",
+            "chemical_exposure": "Kimyoviy ta'sir",
+            "fire": "Yong'in",
+            "injury": "Jarohat",
+            "electrical": "Elektr",
+            "near_miss": "Hodisa oldi"
+        },
+        "table": {
+            "date": "Sana",
+            "type": "Turi",
+            "severity": "Daraja",
+            "location": "Joy",
+            "status": "Holat",
+            "summary": "Tavsif",
+            "actions": "Harakatlar",
+            "actions_taken": "Ko'rilgan choralar",
+            "unknown_item": "Noma'lum buyum"
+        },
+        "pagination": "{{from}}-{{to}} / {{total}}",
+        "empty": "Hodisalar topilmadi.",
+        "report": {
+            "title": "Hodisani qayd etish"
+        },
+        "detail": {
+            "title": "Hodisa tafsilotlari",
+            "loading": "Yuklanmoqda...",
+            "no_links": "Bog'langan buyumlar yo'q.",
+            "no_attachments": "Ilovalar yo'q.",
+            "no_status": "Holat o'zgarishi yo'q"
+        },
+        "fields": {
+            "type": "Turi",
+            "severity": "Daraja",
+            "status": "Holat",
+            "location": "Joy",
+            "occurred_at": "Sana/vaqt",
+            "reported_at": "Hisobot vaqti",
+            "summary": "Tavsif",
+            "summary_placeholder": "Hodisa haqida qisqacha",
+            "substances": "Ishtirok etgan modda",
+            "substances_placeholder": "Kimyoviy modda yoki uskuna",
+            "actions_taken": "Ko'rilgan choralar",
+            "actions_placeholder": "Darhol bajarilgan ishlar",
+            "injuries": "Jarohatlar",
+            "injuries_placeholder": "Jarohatlarni yozing",
+            "evacuation": "Evakuatsiya",
+            "evacuation_label": "Evakuatsiya talab qilindi",
+            "evacuation_yes": "Ha",
+            "evacuation_no": "Yo'q",
+            "notes": "Izoh",
+            "notes_placeholder": "Qo'shimcha ma'lumot",
+            "link_lots": "Lotlarni bog'lash",
+            "link_items": "Buyumlarni bog'lash",
+            "no_lots": "Bu joyda lotlar yo'q.",
+            "no_items": "Buyumlar yo'q.",
+            "item_limit": "50 ta buyum ko'rsatilgan",
+            "attachments": "Ilovalar",
+            "update_status": "Holatni yangilash",
+            "linked": "Bog'langan buyumlar",
+            "lot_label": "Lot"
+        },
+        "attachments": {
+            "hint": "Fayl biriktiring (10MB gacha)",
+            "selected": "ta fayl",
+            "too_large": "Fayl 10MBdan katta"
+        }
+    },
+    "training": {
+        "title": "Trening",
+        "subtitle": "Xavfli amallar uchun xavfsizlik modullarini yakunlang.",
+        "empty": "Trening modullari mavjud emas.",
+        "actions": {
+            "mark_complete": "Bajarildi deb belgilash",
+            "renew": "Treningni yangilash",
+            "completed": "Trening yakunlandi"
+        },
+        "status": {
+            "complete": "Bajarildi",
+            "expired": "Muddati tugagan",
+            "required": "Majburiy",
+            "optional": "Ixtiyoriy",
+            "completed_on": "{{date}} kuni bajarildi",
+            "expires_on": "{{date}} kuni tugaydi",
+            "required_hint": "Sizning rolingiz uchun majburiy"
+        },
+        "risk": {
+            "low": "Past xavf",
+            "medium": "O'rtacha xavf",
+            "high": "Yuqori xavf"
+        },
+        "gates": {
+            "move_lot": "Lotni ko'chirish",
+            "receive_inventory": "Qabul qilish",
+            "dispose_lot": "Lotni yo'q qilish",
+            "update_waste_status": "Chiqindi holatini yangilash",
+            "create_waste_manifest": "Chiqindi manifesti",
+            "add_waste_entry": "Chiqindi yozuvi"
+        },
+        "gate": {
+            "title": "Trening talab qilinadi",
+            "description": "Bu amal uchun trening modullari kerak.",
+            "missing": "Yetishmaydi",
+            "ack_label": "Trening talabini qabul qilaman va ehtiyotkor bo'laman.",
+            "view_training": "Treningni ko'rish"
+        },
+        "modules": {
+            "basic_lab_safety": {
+                "title": "Laboratoriya xavfsizligi asoslari",
+                "summary": "PPE, xulq-atvor va favqulodda holatlar.",
+                "sections": [
+                    {
+                        "title": "PPE asoslari",
+                        "body": "Ko'zoynak, qo'lqop va xalatdan foydalaning.",
+                        "bullets": [
+                            "Kimyo bilan ishlashdan oldin ko'z himoyasi",
+                            "Soch va kiyimni tartibga keltiring",
+                            "Qo'lqoplar joyini biling"
+                        ]
+                    },
+                    {
+                        "title": "Favqulodda javob",
+                        "body": "To'kilish yoki jarohatda qanday harakat qilish.",
+                        "bullets": [
+                            "Dush va ko'z yuvish joyini biling",
+                            "Hodisani darhol xabar qiling",
+                            "O'tkir buyumlarni alohida tashlang"
+                        ]
+                    }
+                ]
+            },
+            "chemical_handling": {
+                "title": "Kimyoviy moddalar bilan ishlash",
+                "summary": "Xavfsiz ko'chirish va yorliqlash.",
+                "sections": [
+                    {
+                        "title": "Amaliyot",
+                        "body": "Aralashuv va ifloslanishni oldini oling.",
+                        "bullets": [
+                            "Ikkinchi idishlarni yorliqlang",
+                            "Alohida asboblardan foydalaning",
+                            "Ortiqcha modda qaytarilmaydi"
+                        ]
+                    }
+                ]
+            },
+            "storage_compatibility": {
+                "title": "Saqlash mosligi",
+                "summary": "Mos kelmaydigan moddalarni ajrating.",
+                "sections": [
+                    {
+                        "title": "Moslik",
+                        "body": "Oksidlovchi, yonuvchan, kislota va asoslarni ajrating.",
+                        "bullets": [
+                            "Xavf guruhlarini tekshiring",
+                            "Shkaf belgilari bo'yicha ishlang",
+                            "Ziddiyatlarni bildirishingiz kerak"
+                        ]
+                    }
+                ]
+            },
+            "waste_handling": {
+                "title": "Chiqindilar bilan ishlash",
+                "summary": "Chiqindi konteynerlarini xavfsiz yuritish.",
+                "sections": [
+                    {
+                        "title": "Konteynerlar",
+                        "body": "Status va to'ldirish darajasini nazorat qiling.",
+                        "bullets": [
+                            "Yig'ish sanasini yozing",
+                            "Konteynerlarni to'ldirmang",
+                            "Chiqindi oqimini tasdiqlang"
+                        ]
+                    }
+                ]
+            },
+            "equipment_safety": {
+                "title": "Uskuna xavfsizligi",
+                "summary": "Laboratoriya uskunalari bilan xavfsiz ishlash.",
+                "sections": [
+                    {
+                        "title": "Ishlashdan oldin",
+                        "body": "Uskunani tekshiring va muammolarni qayd eting.",
+                        "bullets": [
+                            "Kabellarni tekshiring",
+                            "Nosozliklarni bildiring",
+                            "Ishlab chiqaruvchi ko'rsatmalariga rioya qiling"
+                        ]
+                    }
+                ]
+            },
+            "inventory_receiving": {
+                "title": "Inventarni qabul qilish",
+                "summary": "Qabul, yorliqlash va joylashtirish.",
+                "sections": [
+                    {
+                        "title": "Qabul jarayoni",
+                        "body": "Partiya va etiketkalarni tekshiring.",
+                        "bullets": [
+                            "Miqdor va partiyani tasdiqlang",
+                            "Xavf yorliqlarini chop eting",
+                            "To'g'ri joyga saqlang"
+                        ]
+                    }
+                ]
+            }
+        }
+    },
+    "onboarding": {
+        "title": "Onboarding",
+        "subtitle": "Laboratoriyada xatolarni kamaytirish uchun ro'yxatni bajaring.",
+        "default_title": "Rol uchun ro'yxat",
+        "combined_title": "Birlashtirilgan onboarding talablari",
+        "progress": "{{completed}} / {{total}} majburiy bajarildi",
+        "required": "Majburiy",
+        "done": "Bajarildi",
+        "mark_done": "Bajarildi deb belgilash",
+        "empty": "Onboarding bandlari yo'q.",
+        "no_checklist": "Bu rol uchun ro'yxat mavjud emas.",
+        "actions": {
+            "marked_done": "Band bajarildi.",
+            "marked_undone": "Band bekor qilindi."
+        },
+        "table": {
+            "item": "Band",
+            "status": "Holat"
+        },
+        "checklists": {
+            "student": {
+                "title": "Talaba onboarding"
+            },
+            "teacher": {
+                "title": "O'qituvchi onboarding"
+            },
+            "lab_tech": {
+                "title": "Lab texnik onboarding"
+            },
+            "tech": {
+                "title": "Lab texnik onboarding"
+            },
+            "director": {
+                "title": "Direktor onboarding"
+            },
+            "master_admin": {
+                "title": "Master admin onboarding"
+            }
+        },
+        "items": {
+            "student_profile": {
+                "title": "Profilni to'ldirish",
+                "description": "Ism, rol va kontaktlarni tekshiring."
+            },
+            "student_ppe": {
+                "title": "PPE talablarini ko'rish",
+                "description": "Ko'zoynak va qo'lqop talablarini biling."
+            },
+            "student_storage_labels": {
+                "title": "Saqlash yorliqlari",
+                "description": "Shkaf belgilarini tushuning."
+            },
+            "student_cleanup": {
+                "title": "Tozalash tartibi",
+                "description": "Stolni tozalash va chiqindini tashlash."
+            },
+            "student_emergency": {
+                "title": "FV tayyorgarligi",
+                "description": "Ko'z yuvish, o'chirgich va chiqishlar."
+            },
+            "teacher_plan_module": {
+                "title": "Modul rejalash",
+                "description": "Sinf hajmi va sana belgilang."
+            },
+            "teacher_check_stock": {
+                "title": "Zaxiralarni tekshirish",
+                "description": "Kam zaxira va muddati yaqinlarini ko'ring."
+            },
+            "teacher_safety_brief": {
+                "title": "Xavfsizlik brifingi",
+                "description": "Xavf va PPE ni ko'rib chiqing."
+            },
+            "teacher_waste_flow": {
+                "title": "Chiqindi jarayoni",
+                "description": "Konteyner holati va topshirish."
+            },
+            "teacher_incident": {
+                "title": "Hodisa hisobotlari",
+                "description": "Hodisalarni qayd etish tartibi."
+            },
+            "tech_walkthrough": {
+                "title": "Omborxona ko'rigi",
+                "description": "Saqlash zonalari va moslikni ko'ring."
+            },
+            "tech_storage_rules": {
+                "title": "Saqlash qoidalari",
+                "description": "Shkaf cheklovlarini tekshiring."
+            },
+            "tech_waste_manifest": {
+                "title": "Chiqindi manifesti",
+                "description": "Konteyner yopish va manifest yaratish."
+            },
+            "tech_receiving": {
+                "title": "Qabul jarayoni",
+                "description": "Etiketka va joylashuvni tekshiring."
+            },
+            "tech_equipment": {
+                "title": "Uskuna tayyorligi",
+                "description": "Kalibrovka va jurnallarni tekshiring."
+            },
+            "director_review_safety": {
+                "title": "Xavfsizlik tayyorgarligini ko'rib chiqish",
+                "description": "SDS qamrovi, hodisalar holati va favqulodda tayyorgarlikni tekshiring."
+            },
+            "director_review_readiness": {
+                "title": "Ta'lim tayyorgarligini ko'rib chiqish",
+                "description": "Xodimlar va o'quvchilar majburiy modullarni tugatganini tasdiqlang."
+            },
+            "director_review_incidents": {
+                "title": "Ochiq hodisalarni ko'rib chiqish",
+                "description": "Faol hodisalar va ularga biriktirilgan choralarni tekshiring."
+            },
+            "master_admin_access_review": {
+                "title": "Imtiyozli kirishni ko'rib chiqish",
+                "description": "Yuqori darajadagi rollar faqat tasdiqlangan maktab xodimlariga berilganini tekshiring."
+            },
+            "master_admin_credential_policy": {
+                "title": "Credential siyosatini tasdiqlash",
+                "description": "Vaqtinchalik parollar va hisobni tiklash jarayoni xavfsiz boshqarilayotganini tekshiring."
+            },
+            "master_admin_backup_review": {
+                "title": "Zaxira va tiklashni ko'rib chiqish",
+                "description": "Maktabdagi lokal deployment uchun zaxira holati va tiklash rejasini tekshiring."
+            }
+        }
+    },
+    "dashboard": {
+        "welcome": "Xush kelibsiz, Jeyn.",
+        "total_items": "Jami tovarlar",
+        "skus": "xil",
+        "replenish": "To'ldirish",
+        "alerts": "ogohlantirish",
+        "ready_modules": "Tayyor modullar",
+        "of": "dan",
+        "quick_actions": "Tezkor amallar",
+        "receive": "Qabul qilish",
+        "readiness": "Tayyorgarlik",
+        "low_stock_header": "Kam qolgan tovarlar",
+        "recent_activity": "So'nggi faollik",
+        "no_movement": "So'nggi harakatlar yo'q.",
+        "all_nominal": "Barcha zaxiralar joyida.",
+        "view_all": "Barchasini ko'rish",
+        "current_qty": "Joriy miqdor",
+        "restock": "Buyurtma"
+    },
+    "analytics": {
+        "inventory_composition": "Inventar tarkibi",
+        "stock_health": "Zaxira holati",
+        "safety_profile": "Xavfsizlik profili",
+        "curriculum_readiness": "O'quv rejasi tayyorgarligi",
+        "healthy_stock": "Yetarli",
+        "low_stock": "Kam qolgan",
+        "ready": "Tayyor",
+        "missing": "Yetishmayapti"
+    },
+    "reports": {
+        "title": "Hisobotlar",
+        "subtitle": "Haftalik va oylik laboratoriya boshqaruvi uchun tezkor hisobotlar.",
+        "export_csv": "CSV eksport",
+        "export_pdf": "PDF eksport",
+        "pagination": "{{from}}-{{to}} / {{total}} ko'rsatilmoqda",
+        "summary": {
+            "expiring": "Muddati yaqin",
+            "low_stock": "Kam zaxira",
+            "conflicts": "Ziddiyatli joylar",
+            "waste_open": "Ochiq chiqindi konteynerlari"
+        },
+        "charts": {
+            "stock_health": "Zaxira holati",
+            "stock_ok": "Mavjud",
+            "stock_low": "Kam zaxira",
+            "waste_status": "Chiqindi holati"
+        },
+        "filters": {
+            "window": "Oyna",
+            "days": "kun",
+            "location": "Joy",
+            "all_locations": "Barcha joylar",
+            "start_date": "Boshlanish sana",
+            "end_date": "Tugash sana",
+            "user": "Foydalanuvchi",
+            "any_user": "Istalgan foydalanuvchi"
+        },
+        "expiring": {
+            "title": "Muddati yaqin",
+            "description": "Tanlangan oynada muddati tugaydigan faol lotlar.",
+            "empty": "Bu oynada muddati tugaydigan lotlar yo'q.",
+            "table": {
+                "item": "Buyum",
+                "lot": "Lot",
+                "location": "Joy",
+                "expiry": "Muddati",
+                "days_left": "Qolgan kunlar",
+                "qty": "Miqdor",
+                "unit": "Birlik"
+            }
+        },
+        "low_stock": {
+            "title": "Kam zaxira",
+            "description": "Minimal zaxiradan past bo'lgan inventar.",
+            "empty": "Kam zaxirali buyumlar topilmadi.",
+            "table": {
+                "item": "Buyum",
+                "location": "Joy",
+                "qty": "Miqdor",
+                "min": "Min zaxira",
+                "unit": "Birlik"
+            }
+        },
+        "high_hazard": {
+            "title": "Yuqori xavfli inventar",
+            "description": "Tanlangan GHS sinflariga mos buyumlar.",
+            "empty": "Tanlangan GHS kodlariga mos buyumlar yo'q.",
+            "table": {
+                "item": "Buyum",
+                "location": "Joy",
+                "ghs": "GHS kodlar",
+                "hazard_groups": "Xavf guruhlari",
+                "qty": "Miqdor",
+                "unit": "Birlik"
+            }
+        },
+        "conflicts": {
+            "title": "Saqlash ziddiyatlari",
+            "description": "Mos kelmaydigan saqlash holati aniqlangan joylar.",
+            "empty": "Ziddiyatlar aniqlanmadi.",
+            "vs": "vs",
+            "table": {
+                "location": "Joy",
+                "count": "Ziddiyatlar soni",
+                "pairs": "Ziddiyat juftlari",
+                "hazard_groups": "Xavf guruhlari"
+            }
+        },
+        "movement": {
+            "title": "Ko'chirish jurnali",
+            "description": "Sana oralig'i, foydalanuvchi va joy bo'yicha ko'chirishlar.",
+            "empty": "Bu davrda ko'chirishlar topilmadi.",
+            "table": {
+                "timestamp": "Vaqt",
+                "action": "Harakat",
+                "user": "Foydalanuvchi",
+                "from": "Qayerdan",
+                "to": "Qayerga",
+                "details": "Tafsilotlar"
+            }
+        },
+        "waste": {
+            "title": "Chiqindilar holati",
+            "description": "Chiqindi konteynerlari to'ldirish va eskirish bilan.",
+            "empty": "Chiqindi konteynerlari topilmadi.",
+            "rollups": {
+                "open_ready": "Ochiq yoki tayyor",
+                "high_fill": "Yuqori to'ldirish",
+                "overdue": "Muddati o'tgan yig'ish"
+            },
+            "table": {
+                "container": "Konteyner",
+                "status": "Holat",
+                "location": "Joy",
+                "fill": "To'ldirish",
+                "current": "Joriy",
+                "capacity": "Sig'im",
+                "accumulation": "Yig'ish boshi",
+                "days": "Kunlar",
+                "stream": "Chiqindi oqimi"
+            }
+        }
+    },
+    "inventory": {
+        "title": "Inventar",
+        "subtitle": "Kimyoviy moddalar, shisha idishlar va jihozlarni boshqarish.",
+        "show_all": "Hammasini ko'rsatish",
+        "low_stock": "Kam qolgan",
+        "add_item": "Element qo'shish",
+        "search_placeholder": "Qidirish...",
+        "table": {
+            "name": "Nomi",
+            "category": "Kategoriya",
+            "stock": "Zaxira",
+            "location": "Joylashuv",
+            "status": "Holat"
+        },
+        "status": {
+            "low_stock": "Kam qolgan",
+            "in_stock": "Mavjud"
+        },
+        "no_items": "Hech narsa topilmadi.",
+        "modal": {
+            "title": "Yangi element qo'shish",
+            "name": "Nomi",
+            "name_placeholder": "m-n, Xlorid kislotasi",
+            "category": "Kategoriya",
+            "unit": "Birlik",
+            "preferred_storage": "Afzal saqlash joyi",
+            "hazard_tags": "Xavf teglari (vergul bilan)",
+            "ghs_classification": "GHS Tasnifi"
+        },
+        "detail": {
+            "receive_stock": "Tovarni qabul qilish",
+            "total_stock": "Umumiy zaxira",
+            "location": "Joylashuv",
+            "documents": "Hujjatlar",
+            "view_sds": "Xavfsizlik pasportini (SDS) ko'rish",
+            "no_sds": "SDS fayli yo'q",
+            "manage_sds": "SDS boshqarish",
+            "sds_url_label": "SDS havolasi",
+            "sds_paste_hint": "Yetkazib beruvchidan PDF havolasini qo'ying.",
+            "save_link": "Havolani saqlash",
+            "active_lots": "Faol partiyalar",
+            "batches": "partiya",
+            "no_stock": "Jismoniy zaxira mavjud emas.",
+            "receive_shipment": "Yukni qabul qilish",
+            "receive_subtitle": "Yangi zaxirani qayd eting, yorliqlarni chop eting va miqdorni yangilang.",
+            "table": {
+                "batch": "Partiya №",
+                "expiry": "Muddati",
+                "location": "Joy",
+                "quantity": "Miqdor",
+                "adjust": "O'zg."
+            },
+            "exp_suffix": "(Muddati o'tgan)",
+            "safety_conflict": "Xavfsizlik ziddiyati aniqlandi",
+            "incompatible_storage": "Mos kelmaydigan saqlash",
+            "conflict_message": "Siz <1>{{name}}</1> ni <3>{{location}}</3> ga joylashtirmoqchisiz.",
+            "conflicts_found": "Topilgan ziddiyatlar:",
+            "hazardous_warning": "Davom etish xavfli vaziyatni yuzaga keltirishi mumkin. Boshqa joy tanlashni tavsiya qilamiz.",
+            "back_to_edit": "Tahrirlashga qaytish",
+            "proceed_anyway": "Baribir davom etish",
+            "quantity_label": "Miqdor ({{unit}})",
+            "storage_location": "Saqlash joyi",
+            "expiry_date": "Yaroqlilik muddati"
+        }
+    },
+    "category": {
+        "all": "Barchasi",
+        "reagent": "Reagent",
+        "glassware": "Idishlar",
+        "equipment": "Jihozlar",
+        "disposable": "Bir martalik",
+        "fridge": "Muzlatgich",
+        "safety cabinet": "Xavfsizlik shkafi",
+        "cupboard": "Javon",
+        "shelf": "Tokcha"
+    },
+    "storeroom": {
+        "title": "Omborxona",
+        "subtitle": "Inventarni saqlash joylariga ko'ra ko'rish.",
+        "lots": "Lotlar",
+        "total_qty": "Jami",
+        "contents_summary": "{{items}} ta buyum - {{lots}} ta lot",
+        "safety_passed": "Xavfsiz",
+        "safety_issue_detected": "{{count}} ta Xavfsizlik Muammosi Aniqlan",
+        "safety_issue_detected_other": "{{count}} ta Xavfsizlik Muammosi Aniqlan",
+        "expiring_badge": "Yaqin orada tugaydi {{count}}",
+        "expired_badge": "Muddati o'tgan {{count}}",
+        "low_stock_badge": "Kam zaxira {{count}}",
+        "contents": "Tarkib",
+        "search_placeholder": "Filtrlash...",
+        "search_lots_placeholder": "Lotlarni filtrlash...",
+        "lots_title": "Lotlar",
+        "conflict_vs": "vs",
+        "table": {
+            "name": "Nomi",
+            "category": "Kategoriya",
+            "qty": "Miqdor",
+            "lots": "Lotlar"
+        },
+        "lots_table": {
+            "item": "Buyum",
+            "lot": "Lot",
+            "qty": "Miqdor",
+            "expiry": "Yaroqlilik",
+            "status": "Holat"
+        },
+        "conflict_alert": {
+            "title": "Mos Kelmaydigan Saqlash Aniqlan",
+            "message": "Ushbu joyda birga saqlash mumkin bo'lmagan kimyoviy moddalar mavjud (masalan, Oksidlovchilar + Yonuvchan). Iltimos, ularni darhol ajrating."
+        },
+        "incompatible": "MOS KELMAYDI",
+        "lot_count": "{{count}} lot",
+        "lot_count_other": "{{count}} lot",
+        "no_lots": "Bu joyda lotlar yo'q.",
+        "no_lot_matches": "Filtr bo'yicha lotlar topilmadi.",
+        "lots_pagination": "{{from}}-{{to}} / {{total}} lot ko'rsatilmoqda",
+        "unknown_item": "Noma'lum buyum",
+        "item_id_label": "Buyum ID: {{id}}",
+        "waste_containers_title": "Chiqindi konteynerlari",
+        "waste_table": {
+            "container": "Konteyner",
+            "stream": "Chiqindi oqimi",
+            "status": "Holat",
+            "fill": "To'ldirish",
+            "accumulation": "Yig'ish boshi",
+            "contents": "Tarkib"
+        },
+        "no_waste_containers": "Bu joyda chiqindi konteynerlari yo'q.",
+        "no_items": "Bu joyda hozircha hech narsa yo'q.",
+        "items_stored": "Bu yerda {{count}} ta buyum saqlanmoqda",
+        "items_stored_other": "Bu yerda {{count}} ta buyum saqlanmoqda"
+    },
+    "learning_centre": {
+        "title": "O'quv Markazi",
+        "subtitle": "Laboratoriya xavfsizligi, GHS belgilari va jihozlar bilan ishlash qoidalari.",
+        "tabs": {
+            "labels": "GHS Belgilari",
+            "ramp": "RAMP Tizimi",
+            "rules": "Xavfsizlik Qoidalari",
+            "equipment": "Jihozlar Bo'yicha Qo'llanma",
+            "storage": "Saqlash bo'yicha Qo'llanma"
+        },
+        "ramp": {
+            "title": "RAMP Xavfsizlik Tizimi",
+            "description": "Amerika Kimyo Jamiyati (ACS) laboratoriya xavfsizligi asosi sifatida RAMP konseptsiyasini tavsiya qiladi. To'rt printsipni tushunish uchun quyidagi harflarni bosing.",
+            "checklist_title": "Asosiy Harakatlar Ro'yxati",
+            "examples_title": "Haqiqiy Misollar",
+            "generator": {
+                "title": "RAMP Baholash Generator",
+                "subtitle": "Xavfsizlik rejangizni tuzing va uni PDF shaklida yuklab oling.",
+                "project_title": "Tajriba / Loyiha Nomi",
+                "project_placeholder": "masalan, Aspirin Sintezi",
+                "download": "Baholashni Yuklab Olish (PDF)"
+            },
+            "steps": {
+                "recognize": {
+                    "title": "Xavflarni Aniqla (Recognize)",
+                    "short": "Potentsial xavfli sharoitlarni aniqlash.",
+                    "description": "Birinchi qadam - tajribangizdagi xavflarni aniqlash. Xavflar - bu zarar etkazishi mumkin bo'lgan kimyoviy modda yoki vaziyatning o'ziga xos xususiyatlari.",
+                    "checklist": [
+                        "Kimyoviy yorliqlarni va GHS belgilarini o'qing.",
+                        "Har bir kimyoviy modda uchun Xavfsizlik Ma'lumotnomalarini (SDS) ko'rib chiqing.",
+                        "Uskunalarni nuqsonlar (uzilgan simlar, yoriqlar) borligini tekshiring.",
+                        "Reaksiya qo'shimcha mahsulotlarini va ularning xavflarini aniqlang.",
+                        "O'tkir narsalar, issiqlik yoki qoqilib ketish kabi jismoniy xavflarni aniqlang."
+                    ],
+                    "examples": [
+                        "Efir shishasida kristallar paydo bo'lganini payqash (potentsial peroksidlar).",
+                        "Reaksiyaning kuchli egzotermik ekanligini (issiqlik chiqarishini) tushunish.",
+                        "Erituvchining o'ta yonuvchan va beqaror ekanligini anglash.",
+                        "Plitkada uzilgan simni ko'rish."
+                    ]
+                },
+                "assess": {
+                    "title": "Xavflarni Bahola (Assess)",
+                    "short": "Zarar ehtimoli va og'irligini baholash.",
+                    "description": "Xavf - bu xavfning haqiqatan ham zarar etkazish ehtimoli. Yuqori xavf har doim ham yuqori xavfni anglatmaydi, agar ta'sir nazorat qilinsa.",
+                    "checklist": [
+                        "Kimyoviy moddalar qanchalik zaharli yoki reaktiv?",
+                        "Tajriba ko'lami qanday? (Kattaroq = Yuqori Xavf)",
+                        "Nima noto'g'ri ketishi mumkin? (To'kilishlar, nazoratsiz reaksiyalar)",
+                        "Eng yomon stsenariy qanday?",
+                        "Siz yolg'iz ishlayapsizmi? (Xavfni oshiradi)"
+                    ],
+                    "examples": [
+                        "Efir peroksidlari zarbaga sezgir va o'limga olib kelishini aniqlash (Yuqori Og'irlik/Yuqori Xavf).",
+                        "Reaksiya harorati erituvchining qaynash nuqtasidan oshib ketishi mumkinligini hisoblash.",
+                        "1 litr kislata to'kilishi 1 ml dan ko'ra yomonroq ekanligini baholash."
+                    ]
+                },
+                "minimize": {
+                    "title": "Xavflarni Kamaytir (Minimize)",
+                    "short": "Xavfni kamaytirish uchun nazorat choralarini qo'llash.",
+                    "description": "Ishni boshlashdan oldin xavfni maqbul darajaga tushirish uchun 'Nazorat Ierarxiyasi'dan foydalaning.",
+                    "checklist": [
+                        "O'zgartirish: Xavfsizroq kimyoviy moddadan foydalana olasizmi?",
+                        "Muhandislik: Tutun shkafi yoki himoya ekranidan foydalaning.",
+                        "Tartib-qoidalar: Yozma SOP larga rioya qiling va miqdorlarni kamaytiring.",
+                        "SHX (PPE): Ko'zoynak, qo'lqop va xalat kiying.",
+                        "Tozalik: Ish joyingizni tartibli saqlang."
+                    ],
+                    "examples": [
+                        "Efir shishasini ko'chirishdan oldin peroksidlar borligini tekshirish.",
+                        "Reaksiyani doimiy sovutish uchun muz vannasidan foydalanish.",
+                        "Tutun shkafi ichida, oyna tushirilgan holda ishlash.",
+                        "Imkon bo'lsa, Benzolni Toluol bilan almashtirish."
+                    ]
+                },
+                "prepare": {
+                    "title": "Favqulodda Vaziyatlarga Tayyorlan (Prepare)",
+                    "short": "Baxtsiz hodisalarga javob berishga tayyor bo'ling.",
+                    "description": "Yaxshi rejalashtirish bilan ham baxtsiz hodisalar yuz beradi. Nima qilish kerakligini aniq bilish hayotni saqlab qoladigan soniyalarni tejaydi.",
+                    "checklist": [
+                        "Eng yaqin ko'z yuvish joyi, dush va o't o'chirgichni toping.",
+                        "Kimyoviy moddalaringiz uchun to'kilishlarni tozalash tartibini biling.",
+                        "Aniq chiqish yo'liga ega bo'ling.",
+                        "Kimga qo'ng'iroq qilishni biling (Xavfsizlik Xizmati / 101).",
+                        "Kimyoviy kuyishlar uchun birinchi yordamni ko'rib chiqing."
+                    ],
+                    "examples": [
+                        "B sinfidagi o't o'chirgichning 3 metr masofada ekanligiga ishonch hosil qilish.",
+                        "Hamkasblarni xavfli bosqichni bajarayotganingiz haqida ogohlantirish.",
+                        "Ayniqsa kislotalar uchun to'kilishlarni tozalash to'plamini tayyorlash.",
+                        "Telefoningizda zaharlanishni nazorat qilish markazi raqamini saqlash."
+                    ]
+                }
+            }
+        },
+        "storage": {
+            "title": "Interaktiv Saqlash Qo'llanmasi",
+            "subtitle": "Moslik qoidalari va saqlash bo'yicha tavsiyalarni ko'rish uchun har qanday xavf belgisini bosing.",
+            "compatible": "Mos keladi",
+            "incompatible": "Mos kelmaydi",
+            "selected_class": "Tanlangan Xavf Sinfi",
+            "compatibility_matrix": "Moslik Matritsasi",
+            "legend": {
+                "safe": "Birga saqlash xavfsiz",
+                "unsafe": "Birga saqlamang (Yong'in/Portlash xavfi)",
+                "caution": "Maxsus SDS ni tekshiring"
+            },
+            "tips": {
+                "GHS01": "Maxsus portlovchi moddalar omborida saqlang. Issiqlik va boshqa kimyoviy moddalardan uzoqroq tuting.",
+                "GHS02": "Maxsus Yonuvchan Suyuqliklar shkafida saqlang. Oksidlovchilar va uchqun manbalaridan uzoqroq tuting.",
+                "GHS03": "Yonuvchan moddalardan uzoqroq saqlang. Salqin, yog'och bo'lmagan shkafda saqlang.",
+                "GHS04": "Ballonlarni tik holda zanjirlar bilan mahkamlang. Issiqlikdan uzoq, yaxshi shamollatiladigan joyda saqlang.",
+                "GHS05": "Korroziy moddalar shkafida saqlang. Shkaf ichida kislotalarni ishqorlardan ajrating.",
+                "GHS06": "Qulflangan, shamollatiladigan shkafda saqlang. Qattiq kirish nazorati talab qilinadi.",
+                "GHS07": "Mos keladigan kimyoviy moddalar bilan salqin, quruq joyda saqlang.",
+                "GHS08": "Belgilangan joyda saqlang. Suyuqlik bo'lsa, ikkilamchi idishdan foydalaning.",
+                "GHS09": "Kanalizatsiyaga tushishining oldini olgan holda, umumiy kimyoviy moddalar bilan saqlang."
+            }
+        },
+        "rules": {
+            "attire": {
+                "title": "To'g'ri Kiyim",
+                "description": "Har doim yopiq poyabzal va uzun shim kiying. Uzun sochlarni yig'ing va keng kiyimlardan saqlaning."
+            },
+            "food": {
+                "title": "Oziq-ovqat va Ichimliklar Yo'q",
+                "description": "Xavfli kimyoviy moddalarni yutib yubormaslik uchun laboratoriyada hech qachon ovqatlanmang, ichmang va saqich chaynamang."
+            },
+            "ppe": {
+                "title": "SHX Majburiy",
+                "description": "Kimyoviy moddalar bilan ishlaganda har doim himoya ko'zoynagi va laboratoriya xalatini kiying."
+            },
+            "exits": {
+                "title": "Chiqish Yo'llarini Biling",
+                "description": "Ishni boshlashdan oldin eng yaqin yong'in chiqish yo'llari, ko'z yuvish stantsiyalari va o't o'chirgichlarni toping."
+            },
+            "emergency": {
+                "title": "Favqulodda Vaziyatlarda",
+                "content": "Darhol Xavfsizlik Xizmatiga 555-0199 raqami orqali yoki 101 ga qo'ng'iroq qiling. Barcha to'kilishlar va jarohatlar haqida, qanchalik kichik bo'lmasin, rahbaringizga xabar bering."
+            }
+        },
+        "equipment": {
+            "function": "Vazifasi",
+            "tip": "Maslahat",
+            "goggles": {
+                "name": "Himoya Ko'zoynagi",
+                "use": "Ko'zlarni kimyoviy sachrashlar, tutun va qoldiqlardan himoya qiladi.",
+                "tip": "Tasmichni mahkam joylashishi uchun sozlang. Qo'lqop kiygan holda ko'zingizga tegmang."
+            },
+            "coat": {
+                "name": "Laboratoriya Xalati",
+                "use": "Teri va kiyimni to'kilishlar va sachrashlardan himoya qiladi.",
+                "tip": "Barcha tugmalarni yoping. Agar ifloslangan bo'lsa, darhol yeching."
+            },
+            "gloves": {
+                "name": "Nitril Qo'lqoplar",
+                "use": "Qo'llarni kimyoviy aloqadan himoya qiladi.",
+                "tip": "Ishlatishdan oldin teshiklar borligini tekshiring. Sachrasa darhol almashtiring."
+            },
+            "hood": {
+                "name": "Tutun Shkafi",
+                "use": "Xavfli tutun va bug'larni ventilyatsiya qiladi.",
+                "tip": "Oynani to'g'ri darajada saqlang. Shkafning ichida kamida 15 sm chuqurlikda ishlang."
+            }
+        },
+        "ghs_modal": {
+            "meaning": "Ma'nosi va Xavflari",
+            "precautions": "Xavfsizlik Choralar",
+            "examples": "Umumiy Misollar",
+            "close": "Qo'llanmani Yopish"
+        }
+    },
+    "ghs": {
+        "GHS01": {
+            "name": "Portlovchi",
+            "description": "Barqaror bo'lmagan portlovchi moddalar, o'z-o'zidan reaksiyaga kirishuvchi moddalar va organik peroksidlar.",
+            "details": "Ushbu belgi portlashi mumkin bo'lgan moddalarni, shu jumladan organik peroksidlar va havo ta'sirisiz ham portlash xavfi bo'lgan o'ta beqaror materiallarni anglatadi.",
+            "precautions": "Issiqlik, uchqunlar, ochiq olov va issiq yuzalardan uzoqroq tuting. Chekish mumkin emas. Himoya kiyimi va ko'z/yuz himoyasini taqing.",
+            "examples": "Mushaklar, O'q-dorilar, TNT, Pikrin kislotasi"
+        },
+        "GHS02": {
+            "name": "Yonuvchan",
+            "description": "Yonuvchan gazlar, aerozollar, suyuqliklar va qattiq moddalar.",
+            "details": "Agar olov manbai bo'lsa, havoda yonib ketadigan va yonishda davom etadigan moddalarni ko'rsatadi.",
+            "precautions": "Idishni mahkam yopiq holda saqlang. Yaxshi havalandırılan joyda saqlang. Salqin joyda saqlang.",
+            "examples": "Aseton, Etanol, Metanol, Benzin, Aerozollar"
+        },
+        "GHS03": {
+            "name": "Oksidlovchi",
+            "description": "Yong'inni keltirib chiqarishi yoki kuchaytirishi mumkin bo'lgan oksidlovchi gazlar, suyuqliklar va qattiq moddalar.",
+            "details": "Oksidlovchilar boshqa materiallarning yonishiga sabab bo'lishi yoki hissa qo'shishi mumkin. Ular kislorod chiqaradi.",
+            "precautions": "Kiyim va boshqa yonuvchan materiallardan uzoqroq tuting. Yong'inga chidamli kiyim kiying.",
+            "examples": "Oqartiruvchi, Kislorod, Vodorod peroksidi, Azot kislotasi"
+        },
+        "GHS04": {
+            "name": "Bosim ostidagi gaz",
+            "description": "Bosim ostidagi gazlar, suyultirilgan gazlar, eritilgan gazlar.",
+            "details": "Bosim ostida gazni o'z ichiga oladi; qizdirilganda portlashi mumkin.",
+            "precautions": "Quyosh nurlaridan saqlang. Yaxshi havalandırılan joyda saqlang.",
+            "examples": "Suyuq Azot, Propan Tanklari, Kislorod Ballonlari, Karbonat Angidrid"
+        },
+        "GHS05": {
+            "name": "Korroziy (Yemiruvchi)",
+            "description": "Teri kuyishi, ko'zning shikastlanishi yoki metallarning korroziyasiga olib keladigan moddalar.",
+            "details": "Ushbu moddalar metallarni yemiradi va odam terisi va ko'zlariga teganda qaytarilmas zarar etkazadi.",
+            "precautions": "Chang yoki tumanni nafas qilmang. Himoya qo'lqoplari / kiyimi / ko'z himoyasini taqing. Ishlagandan so'ng yaxshilab yuving.",
+            "examples": "Xlorid kislotasi, Sulfat kislotasi, Quvurlarni tozalash vositalari, Kaustik soda"
+        },
+        "GHS06": {
+            "name": "Zaharli",
+            "description": "Yutish, teri bilan aloqa qilish yoki nafas olish orqali o'tkir zaharlanish (o'limga olib keluvchi).",
+            "details": "O'limga yoki jiddiy sog'liqqa zarar etkazish uchun juda kam dozalar talab qilinadigan moddalarni ko'rsatadi.",
+            "precautions": "Chang / tutun / gaz / tuman / bug' / sprey bilan nafas olmang. Faqat ochiq havoda yoki yaxshi havalandırılan joyda ishlating.",
+            "examples": "Sianid, Mishyak, Metanol, Uglerod monoksidi"
+        },
+        "GHS07": {
+            "name": "Zararli / Tirnash xususiyati beruvchi",
+            "description": "Teri / ko'zning tirnash xususiyati, terining sezgirligi, giyohvandlik ta'siri.",
+            "details": "Teri tirnash xususiyati yoki uyquchanlik kabi kamroq jiddiy sog'liq uchun xavflar uchun ishlatiladi.",
+            "precautions": "Bug'lar bilan nafas olishdan saqlaning. Ishlagandan so'ng qo'llarni yaxshilab yuving.",
+            "examples": "Yuvish vositalari, Aseton bug'lari, Izopropil spirti"
+        },
+        "GHS08": {
+            "name": "Sog'liq uchun xavf",
+            "description": "Kanserogenlik, mutagenlik, reproduktiv toksiklik.",
+            "details": "Saraton, genetik nuqsonlar yoki nafas olish sezgirligi kabi jiddiy uzoq muddatli sog'liqqa ta'sirni ko'rsatadi.",
+            "precautions": "Ishlatishdan oldin maxsus ko'rsatmalarni oling. Shaxsiy himoya vositalarini taqing.",
+            "examples": "Formaldegid, Asbest, Qo'rg'oshin, Benzol, Simob"
+        },
+        "GHS09": {
+            "name": "Atrof-muhit uchun xavfli",
+            "description": "Suv muhiti uchun xavfli (o'tkir yoki surunkali).",
+            "details": "Ushbu moddalar suv organizmlari uchun zaharli bo'lib, uzoq muddatli salbiy ta'sir ko'rsatishi mumkin.",
+            "precautions": "Atrof-muhitga chiqishdan saqlaning. To'kilganlarni yig'ing.",
+            "examples": "Pestitsidlar, Biotsidlar, Simob, Benzin"
+        }
+    },
+    "common": {
+        "cancel": "Bekor qilish",
+        "create": "Yaratish",
+        "save": "Saqlash",
+        "previous": "Oldingi",
+        "next": "Keyingi"
+    },
+    "roles": {
+        "master_admin": "Master Admin",
+        "admin": "Administrator",
+        "director": "Maktab direktori",
+        "teacher": "Kimyo O'qituvchisi",
+        "lab_tech": "Laboratoriya texnigi",
+        "student": "O'quvchi",
+        "technician": "Laborant"
+    },
+    "auth": {
+        "welcome_back": "Xush kelibsiz",
+        "sign_in_subtitle": "Ambar tizimiga kirish",
+        "username_label": "Foydalanuvchi nomi",
+        "password_label": "Parol",
+        "username_placeholder": "Foydalanuvchi nomini kiriting",
+        "password_placeholder": "Parolni kiriting",
+        "sign_in_button": "Kirish",
+        "demo_hint": "Demo: admin / admin123",
+        "copyright": "© {{year}} Ambar Inc."
+    }
+}

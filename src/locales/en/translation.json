@@ -1,0 +1,1876 @@
+{
+    "nav": {
+        "menu_main": "Main Menu",
+        "menu_compliance": "Compliance",
+        "menu_management": "Management",
+        "menu_lifecycle": "Material Lifecycle",
+        "menu_lab_education": "Lab & Education",
+        "menu_compliance_safety": "Compliance & Safety",
+        "menu_people_admin": "People & Admin",
+        "dashboard": "Dashboard",
+        "analytics": "Reports",
+        "inventory": "Inventory",
+        "receiving": "Receiving",
+        "storeroom": "Storeroom",
+        "curriculum": "Curriculum",
+        "training": "Training",
+        "onboarding": "Onboarding",
+        "incidents": "Incidents",
+        "safety": "Safety Hub",
+        "emergency": "Emergency Hub",
+        "learning": "Learning Centre",
+        "settings": "Settings",
+        "logout": "Sign Out"
+    },
+    "sds": {
+        "missing": "No SDS",
+        "outdated": "Outdated",
+        "present": "Present"
+    },
+    "header": {
+        "search_placeholder": "Search items...",
+        "notifications": {
+            "title": "Notifications",
+            "alerts": "alerts",
+            "low_stock": "Low Stock:",
+            "remaining": "remaining",
+            "empty": "No new notifications",
+            "view_inventory": "View Inventory"
+        }
+    },
+    "command_palette": {
+        "placeholder": "Search items, lots, locations, SDS, waste entries",
+        "open": "Open command palette",
+        "quick_actions": "Quick actions",
+        "pin": "Pin",
+        "unpin": "Unpin",
+        "labels": {
+            "context": "Context",
+            "item": "Item",
+            "location": "Location",
+            "sds": "Safety data sheet",
+            "waste_entry": "Waste entry"
+        },
+        "sections": {
+            "actions": "Actions",
+            "pinned": "Pinned",
+            "recent": "Recent",
+            "items": "Items",
+            "lots": "Lots",
+            "locations": "Locations",
+            "sds": "SDS",
+            "waste": "Waste entries"
+        },
+        "actions": {
+            "receive": "Receive",
+            "receive_desc": "Receive new stock and print labels",
+            "receive_desc_item": "Receive stock for {{name}}",
+            "move": "Move",
+            "move_desc": "Move inventory between locations",
+            "move_desc_lot": "Move lot {{lot}}",
+            "consume": "Consume",
+            "consume_desc": "Log usage against a lot",
+            "consume_desc_lot": "Consume lot {{lot}}",
+            "print_label": "Print label",
+            "print_label_desc": "Print receiving labels",
+            "print_label_desc_lot": "Reprint label for this lot",
+            "create_waste": "Create waste",
+            "create_waste_desc": "Log a waste entry",
+            "create_waste_desc_container": "Add entry to {{container}}",
+            "stocktake": "Stocktake",
+            "stocktake_desc": "Open inventory reports",
+            "report_incident": "Report incident",
+            "report_incident_desc": "Start an incident report"
+        },
+        "empty": "No matches found.",
+        "searching": "Searching lots..."
+    },
+    "safety": {
+        "tabs": {
+            "overview": "Overview",
+            "waste_log": "Waste Logs",
+            "sds_library": "SDS Library"
+        },
+        "title": "Safety Hub",
+        "subtitle": "Manage chemical compliance, compatibility, and hazardous waste.",
+        "log_waste_button": "Log Waste Disposal",
+        "alerts_title": "Storage Compatibility Alerts",
+        "high_risk": "High Risk",
+        "incompatible_items": "Incompatible items found:",
+        "and_more": "...and more",
+        "sds_library": {
+            "title": "Centralized SDS Library",
+            "search_placeholder": "Search by chemical name...",
+            "status": "Status",
+            "item": "Item Name",
+            "actions": "Actions",
+            "view": "View SDS",
+            "missing": "Missing SDS",
+            "upload": "Upload",
+            "category": "Category",
+            "location": "Location"
+        },
+        "all_clear": {
+            "title": "All Clear!",
+            "message": "No storage compatibility issues detected."
+        },
+        "waste_log": {
+            "title": "Hazardous Waste Log",
+            "date": "Date",
+            "waste_stream": "Waste Stream",
+            "amount": "Amount",
+            "user": "User",
+            "notes": "Notes"
+        },
+        "reference_matrix": "Reference: Interaction Matrix",
+        "do_not_store_with": "Do not store with:",
+        "modal": {
+            "title": "Log Hazardous Waste",
+            "waste_type": "Waste Type",
+            "select_stream": "Select Stream...",
+            "amount": "Amount",
+            "unit": "Unit",
+            "notes": "Notes",
+            "notes_placeholder": "Contents, concentration, etc.",
+            "cancel": "Cancel",
+            "submit": "Submit Log"
+        }
+    },
+    "emergency": {
+        "title": "Emergency Hub",
+        "subtitle": "Immediate actions and contacts for laboratory emergencies.",
+        "log_incident": "Report incident",
+        "view_protocol": "View protocol",
+        "close_protocol": "Close protocol",
+        "snapshot": {
+            "open_incidents": "Open incidents",
+            "incident_desc": "Requires review and response.",
+            "critical_protocols": "Critical protocols",
+            "protocol_desc": "High-risk scenarios ready.",
+            "priority_contacts": "Priority contacts",
+            "contacts_desc": "Decision makers on call.",
+            "sds_coverage": "SDS coverage",
+            "missing_sds": "{{count}} items missing SDS"
+        },
+        "decision": {
+            "title": "Decision desk",
+            "subtitle": "Choose a scenario to guide response.",
+            "time_hint": "First 3 minutes matter.",
+            "key_decisions": "Key decisions",
+            "steps": "Scenario steps",
+            "contacts": "Decision makers",
+            "priority": "Priority {{value}}",
+            "no_contacts": "No decision makers listed.",
+            "contact_hint": "Use priority 1-2 contacts first."
+        },
+        "protocols": {
+            "title": "Critical protocols",
+            "fire": {
+                "title": "Fire emergency",
+                "description": "Procedures for fire and smoke",
+                "steps": [
+                    {
+                        "cmd": "ALERT",
+                        "desc": "Pull alarm and notify staff immediately."
+                    },
+                    {
+                        "cmd": "EVACUATE",
+                        "desc": "Lead students to the assembly point."
+                    },
+                    {
+                        "cmd": "EXTINGUISH",
+                        "desc": "Use extinguisher only if trained and safe."
+                    },
+                    {
+                        "cmd": "ACCOUNT",
+                        "desc": "Account for all students and staff."
+                    }
+                ]
+            },
+            "spill": {
+                "title": "Chemical spill",
+                "description": "Containment and cleanup response",
+                "steps": [
+                    {
+                        "cmd": "ISOLATE",
+                        "desc": "Clear the area and restrict access."
+                    },
+                    {
+                        "cmd": "IDENTIFY",
+                        "desc": "Identify chemical and hazards."
+                    },
+                    {
+                        "cmd": "CONTAIN",
+                        "desc": "Use spill kit to contain safely."
+                    },
+                    {
+                        "cmd": "REPORT",
+                        "desc": "Document the spill and disposal."
+                    }
+                ]
+            },
+            "chemical_burn": {
+                "title": "Chemical burn",
+                "description": "Immediate response for exposure",
+                "steps": [
+                    {
+                        "cmd": "FLUSH",
+                        "desc": "Rinse affected area with water for 15 minutes."
+                    },
+                    {
+                        "cmd": "REMOVE",
+                        "desc": "Remove contaminated clothing safely."
+                    },
+                    {
+                        "cmd": "CALL",
+                        "desc": "Seek medical attention promptly."
+                    }
+                ]
+            },
+            "shock": {
+                "title": "Electrical shock",
+                "description": "Power-off and first response",
+                "steps": [
+                    {
+                        "cmd": "POWER OFF",
+                        "desc": "Turn off power at source or breaker."
+                    },
+                    {
+                        "cmd": "SEPARATE",
+                        "desc": "Use non-conductive object if needed."
+                    },
+                    {
+                        "cmd": "CHECK",
+                        "desc": "Assess breathing and pulse."
+                    },
+                    {
+                        "cmd": "CALL",
+                        "desc": "Contact emergency services."
+                    }
+                ]
+            },
+            "trauma": {
+                "title": "Trauma / first aid",
+                "description": "Injuries, burns, and cuts",
+                "steps": [
+                    {
+                        "cmd": "STABILIZE",
+                        "desc": "Stop bleeding and stabilize injured person."
+                    },
+                    {
+                        "cmd": "PROTECT",
+                        "desc": "Use gloves and barrier protection."
+                    },
+                    {
+                        "cmd": "DOCUMENT",
+                        "desc": "Record injury and actions taken."
+                    }
+                ]
+            }
+        },
+        "contacts": {
+            "general": "General (112)",
+            "fire": "Fire",
+            "medical": "Ambulance",
+            "police": "Police",
+            "gas": "Gas",
+            "security": "Campus Security"
+        },
+        "sds": {
+            "title": "Quick SDS access",
+            "search_title": "Find a safety data sheet",
+            "search_hint": "Search by item name to open SDS quickly.",
+            "search_placeholder": "Search item name...",
+            "empty": "No SDS matches this search.",
+            "view": "View SDS",
+            "missing": "Missing SDS"
+        }
+    },
+    "incidents": {
+        "title": "Incidents",
+        "subtitle": "Record safety incidents and follow-up actions.",
+        "actions": {
+            "report": "Report incident",
+            "export_csv": "Export CSV",
+            "export_pdf": "Export PDF",
+            "submit": "Submit report",
+            "saving": "Saving...",
+            "created": "Incident recorded"
+        },
+        "filters": {
+            "status": "Status",
+            "type": "Type",
+            "severity": "Severity",
+            "location": "Location",
+            "all": "All",
+            "all_locations": "All locations"
+        },
+        "status": {
+            "open": "Open",
+            "under_review": "Under review",
+            "closed": "Closed"
+        },
+        "severity": {
+            "low": "Low",
+            "medium": "Medium",
+            "high": "High",
+            "critical": "Critical"
+        },
+        "types": {
+            "chemical_spill": "Chemical spill",
+            "chemical_exposure": "Chemical exposure",
+            "fire": "Fire",
+            "injury": "Injury",
+            "electrical": "Electrical",
+            "near_miss": "Near miss"
+        },
+        "table": {
+            "date": "Date",
+            "type": "Type",
+            "severity": "Severity",
+            "location": "Location",
+            "status": "Status",
+            "summary": "Summary",
+            "actions": "Actions",
+            "actions_taken": "Actions taken",
+            "unknown_item": "Unknown item"
+        },
+        "pagination": "Showing {{from}}-{{to}} of {{total}}",
+        "empty": "No incidents found.",
+        "report": {
+            "title": "Report incident"
+        },
+        "detail": {
+            "title": "Incident details",
+            "loading": "Loading incident...",
+            "no_links": "No linked items or lots.",
+            "no_attachments": "No attachments.",
+            "no_status": "No status changes"
+        },
+        "fields": {
+            "type": "Type",
+            "severity": "Severity",
+            "status": "Status",
+            "location": "Location",
+            "occurred_at": "Occurred at",
+            "reported_at": "Reported at",
+            "summary": "Summary",
+            "summary_placeholder": "Brief description of the incident",
+            "substances": "Substances involved",
+            "substances_placeholder": "Chemicals, mixtures, or equipment involved",
+            "actions_taken": "Actions taken",
+            "actions_placeholder": "Immediate steps taken",
+            "injuries": "Injuries",
+            "injuries_placeholder": "Describe injuries if any",
+            "evacuation": "Evacuation",
+            "evacuation_label": "Evacuation required",
+            "evacuation_yes": "Yes",
+            "evacuation_no": "No",
+            "notes": "Notes",
+            "notes_placeholder": "Additional context",
+            "link_lots": "Link lots",
+            "link_items": "Link items",
+            "no_lots": "No lots available for this location.",
+            "no_items": "No items available.",
+            "item_limit": "Showing first 50 items",
+            "attachments": "Attachments",
+            "update_status": "Update status",
+            "linked": "Linked items",
+            "lot_label": "Lot"
+        },
+        "attachments": {
+            "hint": "Attach photos or documents (max 10MB each)",
+            "selected": "files selected",
+            "too_large": "Attachment exceeds 10MB limit"
+        }
+    },
+    "settings": {
+        "title": "Account Settings",
+        "back": "Back",
+        "active_status": "Active Status",
+        "preferences": "Preferences",
+        "dark_mode": "Dark Mode",
+        "dark_mode_desc": "Adjust the appearance of the application",
+        "language": "Language",
+        "language_desc": "Select your preferred interface language",
+        "notifications": "Notifications",
+        "email_alerts": "Email Alerts",
+        "email_alerts_desc": "Receive summaries of weekly inventory",
+        "push_notifications": "Low Stock Push Notifications",
+        "push_notifications_desc": "Get immediate alerts when items run low",
+        "login_prompt": "Please log in to view settings."
+    },
+    "curriculum": {
+        "title": "Curriculum Readiness",
+        "subtitle": "Plan experiments based on material availability.",
+        "class_size": "Class Size",
+        "experiments": "Experiments",
+        "partial": "Partial",
+        "module_not_found": "Module not found",
+        "grade": "Grade",
+        "simulating": "Simulating for <1>{{size}}</1> students",
+        "plan": {
+            "title": "Plan module",
+            "description": "Set a target date and class size to calculate coverage.",
+            "planned_for": "Planned for",
+            "not_scheduled": "Not scheduled",
+            "date": "Planned date",
+            "class_size": "Class size",
+            "notes": "Notes",
+            "notes_placeholder": "Optional notes for lab prep or safety.",
+            "save": "Save plan",
+            "saved": "Module plan saved.",
+            "coverage_label": "Coverage"
+        },
+        "material_requirements": "Material Requirements",
+        "ready": "Ready",
+        "missing": "Missing",
+        "no_requirements": "No requirements defined for this module.",
+        "table": {
+            "experiment": "Experiment",
+            "item_required": "Item Required",
+            "required": "Required",
+            "available": "Available",
+            "expiry": "Expiry",
+            "status": "Status",
+            "unknown_item": "Unknown Item",
+            "unknown_loc": "Unknown",
+            "loc_prefix": "Loc: "
+        },
+        "coverage": {
+            "no_expiry": "No expiry",
+            "lots_count": "{{count}} lot",
+            "lots_count_other": "{{count}} lots",
+            "unit_mismatch": "Unit mismatch",
+            "expired_lots": "{{count}} expired lot",
+            "expired_lots_other": "{{count}} expired lots",
+            "expiring_soon": "Expiring soon ({{count}})",
+            "expiring_soon_other": "Expiring soon ({{count}})",
+            "hazard": "Hazard",
+            "prep": "Prep"
+        },
+        "prep_list": {
+            "title": "Prep list",
+            "empty": "No prep actions required.",
+            "order": "Order",
+            "move": "Move",
+            "aliquot": "Aliquot",
+            "none": "None",
+            "move_from": "Move from: {{from}}",
+            "move_to": "Move to: {{to}}",
+            "aliquot_hint": "Consider aliquot from {{location}}"
+        },
+        "manual": {
+            "title": "Experiment Manual",
+            "protocol": "Protocol",
+            "no_protocol": "No protocol defined.",
+            "visual_aids": "Visual Aids",
+            "figure_1": "Figure 1: Setup Diagram",
+            "figure_2": "Figure 2: Expected Results",
+            "ramp": "RAMP Safety Assessment",
+            "recognize": "Recognize Hazards",
+            "assess": "Assess Risks",
+            "minimize": "Minimize Risks",
+            "prepare": "Prepare for Emergencies",
+            "no_hazards": "No specific hazards identified.",
+            "risk_incomplete": "Risk assessment incomplete.",
+            "standard_safety": "Follow standard lab safety.",
+            "standard_emergency": "Standard emergency protocols apply."
+        },
+        "builder": {
+            "title": "Experiment Builder",
+            "experiment_title": "Experiment Title",
+            "video_url": "Video URL (Embed)",
+            "image_url": "Diagram Image URL",
+            "add_requirement": "Add Required Item",
+            "protocol_steps": "Protocol Steps",
+            "step_placeholder": "Describe this step...",
+            "no_steps": "No steps added yet.",
+            "add_first_step": "Add the first step",
+            "missing_fields": "Please fill in all required fields"
+        }
+    },
+    "training": {
+        "title": "Training",
+        "subtitle": "Complete role-based safety modules before performing high-risk actions.",
+        "empty": "No training modules available.",
+        "actions": {
+            "mark_complete": "Mark complete",
+            "renew": "Renew training",
+            "completed": "Training completed",
+            "take_quiz": "Take Quiz",
+            "submit_quiz": "Submit Answers",
+            "try_again": "Try Again"
+        },
+        "quiz": {
+            "title": "Knowledge Check",
+            "instruction": "Answer the following questions to complete this module.",
+            "passing_score": "You must answer all questions correctly.",
+            "success": "Great job! You passed the quiz.",
+            "failure": "Some answers were incorrect. Please review the material and try again.",
+            "correct": "Correct!",
+            "incorrect": "Incorrect"
+        },
+        "status": {
+            "complete": "Complete",
+            "expired": "Expired",
+            "required": "Required",
+            "optional": "Optional",
+            "completed_on": "Completed {{date}}",
+            "expires_on": "Expires {{date}}",
+            "required_hint": "Required for your role"
+        },
+        "risk": {
+            "low": "Low risk",
+            "medium": "Medium risk",
+            "high": "High risk"
+        },
+        "gates": {
+            "move_lot": "Move lot",
+            "receive_inventory": "Receive inventory",
+            "dispose_lot": "Dispose lot",
+            "update_waste_status": "Update waste status",
+            "create_waste_manifest": "Create waste manifest",
+            "add_waste_entry": "Add waste entry"
+        },
+        "gate": {
+            "title": "Training required",
+            "description": "You are missing required training modules for this action.",
+            "missing": "Missing modules",
+            "ack_label": "I acknowledge the training requirement and will proceed carefully.",
+            "view_training": "View training"
+        },
+        "modules": {
+            "basic_lab_safety": {
+                "title": "Lab safety basics",
+                "summary": "Core expectations for PPE, lab conduct, and incident response.",
+                "sections": [
+                    {
+                        "title": "PPE essentials",
+                        "body": "Wear goggles, gloves, and lab coats in active lab spaces.",
+                        "bullets": [
+                            "Check eye protection before handling chemicals",
+                            "Tie back hair and secure loose clothing",
+                            "Know where gloves are stored"
+                        ]
+                    },
+                    {
+                        "title": "Incident response",
+                        "body": "Know how to respond to spills, burns, and exposures.",
+                        "bullets": [
+                            "Locate eyewash and safety shower",
+                            "Report incidents immediately",
+                            "Dispose of sharps in proper containers"
+                        ]
+                    }
+                ],
+                "quiz": {
+                    "q1": "Where should you dispose of broken glass?",
+                    "o1": [
+                        "Regular trash bin",
+                        "Broken glass container",
+                        "Sink",
+                        "Leave on bench"
+                    ],
+                    "q2": "What is the detailed response to a chemical spill on skin?",
+                    "o2": [
+                        "Wipe it off",
+                        "Apply lotion",
+                        "Flush with water for 15 mins",
+                        "Cover with bandage"
+                    ]
+                }
+            },
+            "chemical_handling": {
+                "title": "Chemical handling",
+                "summary": "Safe handling, labeling, and dilution practices.",
+                "sections": [
+                    {
+                        "title": "Handling practices",
+                        "body": "Avoid cross-contamination and use proper transfer tools.",
+                        "bullets": [
+                            "Label secondary containers",
+                            "Use dedicated spatulas and droppers",
+                            "Never return unused chemicals to stock"
+                        ]
+                    }
+                ],
+                "quiz": {
+                    "q1": "How should you transfer chemicals from a stock bottle?",
+                    "o1": [
+                        "Pour directly into experiment",
+                        "Use a dedicated spatula/dropper",
+                        "Use a shared spoon",
+                        "Pour onto table"
+                    ],
+                    "q2": "What should you do with unused chemicals taken from a stock bottle?",
+                    "o2": [
+                        "Return to stock bottle",
+                        "Give to another student",
+                        "Dispose as waste",
+                        "Leave on balance"
+                    ]
+                }
+            },
+            "storage_compatibility": {
+                "title": "Storage compatibility",
+                "summary": "Prevent incompatible storage by using hazard group rules.",
+                "sections": [
+                    {
+                        "title": "Compatibility basics",
+                        "body": "Separate oxidizers, flammables, acids, and bases.",
+                        "bullets": [
+                            "Check hazard groups before moving items",
+                            "Follow cabinet labels and constraints",
+                            "Escalate conflicts to a supervisor"
+                        ]
+                    }
+                ],
+                "quiz": {
+                    "q1": "Which hazard groups should NOT be stored together?",
+                    "o1": [
+                        "Acids and Bases",
+                        "Solvents and Water",
+                        "Inert salts",
+                        "Gloves and Coats"
+                    ],
+                    "q2": "Where can you find the compatibility information for a chemical?",
+                    "o2": [
+                        "GHS Labels and SDS",
+                        "Google",
+                        "Taste test",
+                        "Ask a friend"
+                    ]
+                }
+            },
+            "waste_handling": {
+                "title": "Waste handling",
+                "summary": "Track accumulation and manage waste containers safely.",
+                "sections": [
+                    {
+                        "title": "Container rules",
+                        "body": "Label, track, and close waste containers correctly.",
+                        "bullets": [
+                            "Record accumulation start dates",
+                            "Do not overfill containers",
+                            "Confirm waste stream before disposal"
+                        ]
+                    }
+                ],
+                "quiz": {
+                    "q1": "When must you label a waste container?",
+                    "o1": [
+                        "When it is full",
+                        "Before disposal pickup",
+                        "Immediately upon adding waste",
+                        "Never"
+                    ],
+                    "q2": "What is crucial before adding waste to a container?",
+                    "o2": [
+                        "Shake it",
+                        "Confirm waste stream compatibility",
+                        "Heat it up",
+                        "Add water"
+                    ]
+                }
+            },
+            "equipment_safety": {
+                "title": "Equipment safety",
+                "summary": "Maintain and operate equipment safely in shared labs.",
+                "sections": [
+                    {
+                        "title": "Before use",
+                        "body": "Inspect equipment and document issues.",
+                        "bullets": [
+                            "Check cords and connections",
+                            "Report faulty equipment",
+                            "Follow manufacturer guidance"
+                        ]
+                    }
+                ],
+                "quiz": {
+                    "q1": "What should you do if you find a frayed cord on a hot plate?",
+                    "o1": [
+                        "Use duct tape",
+                        "Ignore it",
+                        "Report it and do not use",
+                        "Wiggle it until it works"
+                    ]
+                }
+            },
+            "inventory_receiving": {
+                "title": "Inventory receiving",
+                "summary": "Receive, label, and store new inventory properly.",
+                "sections": [
+                    {
+                        "title": "Receiving workflow",
+                        "body": "Confirm deliveries and apply labels before storage.",
+                        "bullets": [
+                            "Verify quantities and lot numbers",
+                            "Print labels with hazard identifiers",
+                            "Store in correct hazard location"
+                        ]
+                    }
+                ],
+                "quiz": {
+                    "q1": "What must be applied to new inventory items before storage?",
+                    "o1": [
+                        "Price tag",
+                        "Hazard label with ID",
+                        "Decoration",
+                        "Nothing"
+                    ]
+                }
+            }
+        }
+    },
+    "onboarding": {
+        "title": "Onboarding",
+        "subtitle": "Follow the checklist to reduce mistakes in the lab.",
+        "default_title": "Role onboarding checklist",
+        "combined_title": "Combined onboarding requirements",
+        "progress": "Completed {{completed}} of {{total}} required",
+        "required": "Required",
+        "done": "Done",
+        "mark_done": "Mark done",
+        "empty": "No onboarding items assigned.",
+        "no_checklist": "No onboarding checklist available for this role.",
+        "actions": {
+            "marked_done": "Checklist item completed.",
+            "marked_undone": "Checklist item reset."
+        },
+        "table": {
+            "item": "Checklist item",
+            "status": "Status"
+        },
+        "checklists": {
+            "student": {
+                "title": "Student onboarding"
+            },
+            "teacher": {
+                "title": "Teacher onboarding"
+            },
+            "lab_tech": {
+                "title": "Lab tech onboarding"
+            },
+            "tech": {
+                "title": "Lab tech onboarding"
+            },
+            "director": {
+                "title": "Director onboarding"
+            },
+            "master_admin": {
+                "title": "Master admin onboarding"
+            }
+        },
+        "items": {
+            "student_profile": {
+                "title": "Complete your profile",
+                "description": "Verify your name, role, and contact details."
+            },
+            "student_ppe": {
+                "title": "Review PPE expectations",
+                "description": "Confirm goggles, gloves, and lab coat requirements."
+            },
+            "student_storage_labels": {
+                "title": "Understand storage labels",
+                "description": "Learn cabinet tags and hazard group labels."
+            },
+            "student_cleanup": {
+                "title": "Cleanup procedures",
+                "description": "Know how to clear benches and dispose of materials."
+            },
+            "student_emergency": {
+                "title": "Emergency readiness",
+                "description": "Locate eyewash, extinguisher, and exits."
+            },
+            "teacher_plan_module": {
+                "title": "Plan a module",
+                "description": "Set class size and planned date for coverage."
+            },
+            "teacher_check_stock": {
+                "title": "Review stock availability",
+                "description": "Check expiring and low-stock items before labs."
+            },
+            "teacher_safety_brief": {
+                "title": "Prepare safety briefing",
+                "description": "Review hazards and PPE for upcoming labs."
+            },
+            "teacher_waste_flow": {
+                "title": "Review waste flow",
+                "description": "Understand waste container status and pickups."
+            },
+            "teacher_incident": {
+                "title": "Incident reporting",
+                "description": "Know how to log incidents and follow-ups."
+            },
+            "tech_walkthrough": {
+                "title": "Storeroom walkthrough",
+                "description": "Review storage layout and compatibility zones."
+            },
+            "tech_storage_rules": {
+                "title": "Storage rules",
+                "description": "Confirm cabinet constraints and segregation."
+            },
+            "tech_waste_manifest": {
+                "title": "Waste manifest process",
+                "description": "Learn how to close containers and create manifests."
+            },
+            "tech_receiving": {
+                "title": "Receiving workflow",
+                "description": "Verify labels, lots, and location placement."
+            },
+            "tech_equipment": {
+                "title": "Equipment readiness",
+                "description": "Confirm calibration and equipment logs."
+            },
+            "director_review_safety": {
+                "title": "Review safety readiness",
+                "description": "Confirm SDS coverage, incident status, and emergency readiness."
+            },
+            "director_review_readiness": {
+                "title": "Review training readiness",
+                "description": "Check that staff and students have completed required training."
+            },
+            "director_review_incidents": {
+                "title": "Review open incidents",
+                "description": "Inspect current incidents and verify follow-up actions are assigned."
+            },
+            "master_admin_access_review": {
+                "title": "Review privileged access",
+                "description": "Confirm that privileged roles are assigned only to approved school staff."
+            },
+            "master_admin_credential_policy": {
+                "title": "Confirm credential handling",
+                "description": "Verify temporary passwords and account recovery steps are handled securely."
+            },
+            "master_admin_backup_review": {
+                "title": "Review backup and recovery",
+                "description": "Check backup status, recovery steps, and operational continuity for the school deployment."
+            }
+        },
+        "guide": {
+            "title": "Lab Essentials Guide",
+            "welcome": {
+                "title": "Welcome to Ambar",
+                "description": "Your central hub for laboratory safety, inventory management, and curriculum planning. This system helps us maintain a safe and efficient learning environment."
+            },
+            "safety": {
+                "title": "Safety First",
+                "description": "Safety is our top priority. The Safety Hub allows you to check chemical compatibility, log hazardous waste, and access Safety Data Sheets (SDS) instantly.",
+                "action": "Visit Safety Hub"
+            },
+            "inventory": {
+                "title": "Inventory Management",
+                "description": "Track chemicals, glassware, and equipment. Use the search bar or command palette (Ctrl+K) to find items quickly. Always update stock levels when consuming materials.",
+                "action": "Browse Inventory"
+            },
+            "emergency": {
+                "title": "Emergency Procedures",
+                "description": "In case of an incident, the Emergency Hub provides immediate access to critical protocols and contact numbers. Know your exits and safety equipment locations.",
+                "action": "Emergency Protocols"
+            },
+            "extended": {
+                "lims": {
+                    "title": "What is a LIMS?",
+                    "content": "A Laboratory Information Management System (LIMS) is software designed to manage laboratory samples, users, instruments, and other operational functions. Ambar helps you track the lifecycle of every chemical from receiving to disposal, ensuring compliance and safety at every step."
+                },
+                "architecture": {
+                    "title": "System Architecture",
+                    "content": "Ambar is built with a modern, responsive stack. The frontend uses React and Vite for a fast, interactive experience, while Supabase powers the backend with real-time database updates and secure authentication. This ensures that inventory levels and safety alerts are always synchronized across all devices in the lab."
+                },
+                "features": {
+                    "title": "Cool Features to Try",
+                    "content": "Explore the Command Palette (Ctrl+K) for lightning-fast navigation. Check out the 3D Lab Editor to visualize storage constraints. Use the Simulation Mode to test curriculum plans against real inventory levels without affecting actual stock."
+                },
+                "workflow": {
+                    "title": "Standard Workflow",
+                    "content": "1. Receive: Scan incoming items and print labels.\n2. Store: Place items in compatible cabinets as directed.\n3. Consume: Log usage to update quantities.\n4. Dispose: Move empty or expired items to waste streams."
+                }
+            }
+        }
+    },
+    "dashboard": {
+        "welcome": "Welcome back, Jane.",
+        "total_items": "Total Items",
+        "skus": "SKUs",
+        "replenish": "Replenish",
+        "alerts": "alerts",
+        "ready_modules": "Ready Modules",
+        "of": "of",
+        "quick_actions": "Quick Actions",
+        "receive": "Receive",
+        "readiness": "Readiness",
+        "low_stock_header": "Low Stock Alerts",
+        "recent_activity": "Recent Activity",
+        "no_movement": "No recent movement logs.",
+        "all_nominal": "All stock levels nominal.",
+        "view_all": "View All Alerts",
+        "current_qty": "Current Qty",
+        "restock": "Restock"
+    },
+    "analytics": {
+        "inventory_composition": "Inventory Composition",
+        "stock_health": "Stock Health Overview",
+        "safety_profile": "Safety Hazard Profile",
+        "curriculum_readiness": "Curriculum Readiness",
+        "healthy_stock": "Healthy Stock",
+        "low_stock": "Low Stock",
+        "ready": "Ready",
+        "missing": "Missing"
+    },
+    "reports": {
+        "title": "Reports",
+        "subtitle": "Operational reports for weekly and monthly lab management.",
+        "export_csv": "Export CSV",
+        "export_pdf": "Export PDF",
+        "pagination": "Showing {{from}}-{{to}} of {{total}}",
+        "summary": {
+            "expiring": "Expiring soon",
+            "low_stock": "Low stock",
+            "conflicts": "Conflict locations",
+            "waste_open": "Open waste containers"
+        },
+        "charts": {
+            "stock_health": "Stock health",
+            "stock_ok": "In stock",
+            "stock_low": "Low stock",
+            "waste_status": "Waste status"
+        },
+        "filters": {
+            "window": "Window",
+            "days": "days",
+            "location": "Location",
+            "all_locations": "All locations",
+            "start_date": "Start date",
+            "end_date": "End date",
+            "user": "User",
+            "any_user": "Any user"
+        },
+        "expiring": {
+            "title": "Expiring soon",
+            "description": "Active lots expiring within the selected window.",
+            "empty": "No lots expiring in this window.",
+            "table": {
+                "item": "Item",
+                "lot": "Lot",
+                "location": "Location",
+                "expiry": "Expiry",
+                "days_left": "Days left",
+                "qty": "Quantity",
+                "unit": "Unit"
+            }
+        },
+        "low_stock": {
+            "title": "Low stock",
+            "description": "Inventory items below minimum stock level.",
+            "empty": "No low stock items found.",
+            "table": {
+                "item": "Item",
+                "location": "Location",
+                "qty": "Quantity",
+                "min": "Min stock",
+                "unit": "Unit"
+            }
+        },
+        "high_hazard": {
+            "title": "High hazard inventory",
+            "description": "Items matching the selected GHS hazard classes.",
+            "empty": "No items match the selected hazard codes.",
+            "table": {
+                "item": "Item",
+                "location": "Location",
+                "ghs": "GHS codes",
+                "hazard_groups": "Hazard groups",
+                "qty": "Quantity",
+                "unit": "Unit"
+            }
+        },
+        "conflicts": {
+            "title": "Conflicts present",
+            "description": "Locations with incompatible storage detected.",
+            "empty": "No conflicts detected.",
+            "vs": "vs",
+            "table": {
+                "location": "Location",
+                "count": "Conflict count",
+                "pairs": "Conflict pairs",
+                "hazard_groups": "Hazard groups"
+            }
+        },
+        "movement": {
+            "title": "Movement log",
+            "description": "Lot moves by date range, user, and location.",
+            "empty": "No movement logs found for this range.",
+            "table": {
+                "timestamp": "Timestamp",
+                "action": "Action",
+                "user": "User",
+                "from": "From",
+                "to": "To",
+                "details": "Details"
+            }
+        },
+        "waste": {
+            "title": "Waste status summary",
+            "description": "Waste containers with fill levels and aging risk.",
+            "empty": "No waste containers found.",
+            "rollups": {
+                "open_ready": "Open or ready",
+                "high_fill": "High fill",
+                "overdue": "Overdue accumulation"
+            },
+            "table": {
+                "container": "Container",
+                "status": "Status",
+                "location": "Location",
+                "fill": "Fill",
+                "current": "Current",
+                "capacity": "Capacity",
+                "accumulation": "Accumulation start",
+                "days": "Days",
+                "stream": "Waste stream"
+            }
+        }
+    },
+    "inventory": {
+        "title": "Inventory",
+        "subtitle": "Manage chemicals, glassware, and equipment.",
+        "show_all": "Show All",
+        "low_stock": "Low Stock",
+        "add_item": "Add Item",
+        "search_placeholder": "Search items...",
+        "view_hazards": "View Safety Labels",
+        "table": {
+            "name": "Item Name",
+            "category": "Category",
+            "stock": "Stock",
+            "location": "Location",
+            "status": "Status"
+        },
+        "status": {
+            "low_stock": "Low Stock",
+            "in_stock": "In Stock"
+        },
+        "no_items": "No items found.",
+        "modal": {
+            "title": "Add New Item",
+            "name": "Item Name",
+            "name_placeholder": "e.g., Hydrochloric Acid",
+            "category": "Category",
+            "unit": "Unit",
+            "preferred_storage": "Preferred Storage",
+            "hazard_tags": "Hazard Tags (comma separated)",
+            "ghs_classification": "GHS Classification",
+            "ghs_hazards_friendly": "Safety Labels"
+        },
+        "detail": {
+            "receive_stock": "Receive Stock",
+            "total_stock": "Total Stock",
+            "location": "Location",
+            "documents": "Documents",
+            "view_sds": "View Safety Data Sheet (SDS)",
+            "no_sds": "No SDS on file",
+            "manage_sds": "Manage SDS",
+            "sds_url_label": "SDS Link URL",
+            "sds_paste_hint": "Paste link to PDF from supplier.",
+            "save_link": "Save Link",
+            "active_lots": "Active Lots",
+            "batches": "batches",
+            "no_stock": "No physical stock available.",
+            "receive_shipment": "Receive a shipment",
+            "receive_subtitle": "Log new stock, print labels, and update quantities.",
+            "table": {
+                "batch": "Batch #",
+                "expiry": "Expiry",
+                "location": "Location",
+                "quantity": "Quantity",
+                "adjust": "Adjust"
+            },
+            "exp_suffix": "(Exp)",
+            "safety_conflict": "Safety Conflict Detected",
+            "incompatible_storage": "Incompatible Storage",
+            "conflict_message": "You are attempting to store <1>{{name}}</1> in <3>{{location}}</3>.",
+            "conflicts_found": "Conflicts Found:",
+            "hazardous_warning": "Proceeding may create a hazardous situation. We recommend choosing a different location.",
+            "back_to_edit": "Back to Edit",
+            "proceed_anyway": "Proceed Anyway",
+            "quantity_label": "Quantity ({{unit}})",
+            "storage_location": "Storage Location",
+            "expiry_date": "Expiry Date"
+        },
+        "add_success": "Item \"{{name}}\" added successfully",
+        "delete_success": "Item \"{{name}}\" deleted successfully"
+    },
+    "category": {
+        "all": "All",
+        "reagent": "Reagent",
+        "glassware": "Glassware",
+        "equipment": "Equipment",
+        "disposable": "Disposable",
+        "fridge": "Fridge",
+        "safety cabinet": "Safety Cabinet",
+        "cupboard": "Cupboard",
+        "shelf": "Shelf"
+    },
+    "storeroom": {
+        "title": "Storeroom",
+        "subtitle": "Browse inventory by physical storage location.",
+        "lots": "Lots",
+        "total_qty": "Total Qty",
+        "contents_summary": "{{items}} items - {{lots}} lots",
+        "safety_passed": "Safety Check Passed",
+        "safety_issue_detected": "{{count}} Incompatibility Issue Detected",
+        "safety_issue_detected_other": "{{count}} Incompatibility Issues Detected",
+        "expiring_badge": "Expiring {{count}}",
+        "expired_badge": "Expired {{count}}",
+        "low_stock_badge": "Low Stock {{count}}",
+        "contents": "Contents",
+        "search_placeholder": "Filter items...",
+        "search_lots_placeholder": "Filter lots...",
+        "lots_title": "Lots",
+        "conflict_vs": "vs",
+        "table": {
+            "name": "Item Name",
+            "category": "Category",
+            "qty": "Quantity Here",
+            "lots": "Lots"
+        },
+        "lots_table": {
+            "item": "Item",
+            "lot": "Lot",
+            "qty": "Quantity",
+            "expiry": "Expiry",
+            "status": "Status"
+        },
+        "conflict_alert": {
+            "title": "Incompatible Storage Detected",
+            "message": "This location contains chemicals that should not be stored together (e.g., Oxidizers + Flammables). Please segregate these items immediately."
+        },
+        "incompatible": "INCOMPATIBLE",
+        "lot_count": "{{count}} lot",
+        "lot_count_other": "{{count}} lots",
+        "no_lots": "No lots currently stored in this location.",
+        "no_lot_matches": "No lots match this filter.",
+        "lots_pagination": "Showing {{from}}-{{to}} of {{total}} lots",
+        "unknown_item": "Unknown Item",
+        "item_id_label": "Item ID: {{id}}",
+        "waste_containers_title": "Waste Containers",
+        "waste_table": {
+            "container": "Container",
+            "stream": "Waste Stream",
+            "status": "Status",
+            "fill": "Fill",
+            "accumulation": "Accumulation Start",
+            "contents": "Contents"
+        },
+        "no_waste_containers": "No waste containers at this location.",
+        "no_items": "No items currently stored in this location.",
+        "items_stored": "{{count}} item stored here",
+        "items_stored_other": "{{count}} items stored here"
+    },
+    "storage_game": {
+        "title": "Storage Challenge: Storeroom Layout",
+        "subtitle": "Separate incompatible chemicals by shelf. Adjacent shelves count as together.",
+        "scenario": "Scenario",
+        "progress": "Progress",
+        "practice": "Practice",
+        "assessment": "Assessment",
+        "assessment_hint": "Assessment mode hides hints and reasons until the end.",
+        "assessment_hidden": "Reason hidden in assessment mode.",
+        "goal": "Goal",
+        "reference_label": "Reference",
+        "reference": "OSHA Hazard Communication + NFPA storage segregation guidance",
+        "focus_rules": "Focus rules",
+        "all_rules": "All compatibility rules",
+        "scenario_complete": "Scenario complete.",
+        "scenario_incomplete": "Place every chemical safely to advance.",
+        "next_scenario": "Next scenario",
+        "training_complete": "Training complete",
+        "reset": "Reset Scenario",
+        "placed": "Placed:",
+        "cabinets_used": "Cabinets:",
+        "conflicts": "Conflicts:",
+        "score": "Score:",
+        "safety": "Safety:",
+        "empty": "Empty",
+        "cabinet_full": "Cabinet is full",
+        "shelf_full": "Shelf is full",
+        "no_conflicts": "Safe spacing",
+        "clear": "Clear",
+        "bench": "Workbench",
+        "bench_clear": "Bench Clear",
+        "bench_hint": "Drop here to clear a shelf",
+        "room_wall": "Storeroom Wall",
+        "open_cabinet": "Open Cabinet",
+        "open_cabinet_hint": "Select a cabinet door to view shelves.",
+        "active_cabinet": "Active Cabinet",
+        "adjacent_rule": "Adjacent shelves are treated as together for compatibility.",
+        "shelf": {
+            "top": "Top Shelf",
+            "middle": "Middle Shelf",
+            "bottom": "Bottom Shelf"
+        },
+        "relation": {
+            "same_shelf": "same shelf",
+            "adjacent_shelf": "adjacent shelf",
+            "above": "above",
+            "below": "below"
+        },
+        "relation_label": "Relation",
+        "conflict_with": "Conflicts with {{name}} ({{relation}})",
+        "conflict_inspector": "Conflict Inspector",
+        "conflict_none": "No conflicts in this cabinet.",
+        "conflict_hint": "Open a cabinet to review incompatible neighbors.",
+        "conflicts_detected": "{{count}} conflicts detected",
+        "items_count": "{{count}} items",
+        "door_open": "Open",
+        "door_closed": "Closed",
+        "scenarios": {
+            "flammable_oxidizer": {
+                "title": "Flammables vs Oxidizers",
+                "description": "Separate fuels from oxygen sources to prevent rapid combustion.",
+                "goal": "Keep flammable liquids away from oxidizers on the same or adjacent shelves."
+            },
+            "acid_base": {
+                "title": "Acids vs Bases",
+                "description": "Prevent violent neutralization reactions and heat release.",
+                "goal": "Store acids and bases on different shelves or separate cabinets."
+            },
+            "cyanide_acid": {
+                "title": "Cyanides + Acids",
+                "description": "Cyanides can release hydrogen cyanide gas when mixed with acids.",
+                "goal": "Isolate cyanides from acids and acid spill paths."
+            },
+            "water_reactive": {
+                "title": "Water-Reactives",
+                "description": "Water-reactive metals can ignite or explode on contact with moisture.",
+                "goal": "Keep water-reactives isolated from acids, bases, and flammables."
+            },
+            "full_storeroom": {
+                "title": "Full Storeroom",
+                "description": "Apply every rule together to manage mixed hazards.",
+                "goal": "Safely place all chemicals using shelf separation and cabinet choice."
+            }
+        },
+        "complete": "All chemicals safely stored!",
+        "final_score": "Final Score:",
+        "rules_learned": "Rules Learned",
+        "rules_learned_count": "You learned {{count}} compatibility rules!",
+        "no_rules_yet": "Try different combinations to learn compatibility rules!",
+        "conflict": {
+            "title": "Incompatible Storage",
+            "generic": "{{hazardA}} and {{hazardB}} should not be stored together",
+            "check_sds": "Check SDS for specific storage requirements",
+            "acid:base": {
+                "reason": "Violent exothermic reaction → heat, spattering, toxic gas",
+                "learn_0": "Neutralization reactions release significant heat",
+                "learn_1": "Can cause containers to burst or overflow",
+                "learn_2": "Store acids and bases in separate sections with spill containment"
+            },
+            "flammable:oxidizer": {
+                "reason": "Oxidizers accelerate combustion → fire/explosion risk",
+                "learn_0": "Oxidizers release oxygen, which feeds flames",
+                "learn_1": "Even a small spark can trigger rapid combustion",
+                "learn_2": "Keep flammables and oxidizers in separate storage zones"
+            },
+            "acid:toxic": {
+                "reason": "Cyanides + acids → deadly HCN gas (hydrogen cyanide)",
+                "learn_0": "Cyanide salts react with acids to produce hydrogen cyanide gas",
+                "learn_1": "HCN is extremely toxic and can be fatal at low concentrations",
+                "learn_2": "Never store cyanides near acids or in acid spill areas"
+            },
+            "acid:water_reactive": {
+                "reason": "Water-reactive materials + moisture → violent reaction",
+                "learn_0": "Acids often contain water or produce moisture",
+                "learn_1": "Water-reactive metals (Na, K) explode on contact with water",
+                "learn_2": "Store water-reactive materials in dry, isolated locations"
+            },
+            "base:water_reactive": {
+                "reason": "Water-reactive materials + moisture → violent reaction",
+                "learn_0": "Bases often contain water or produce moisture",
+                "learn_1": "Water-reactive metals (Na, K) explode on contact with water",
+                "learn_2": "Store water-reactive materials in dry, isolated locations"
+            },
+            "flammable:water_reactive": {
+                "reason": "Water reactives + organics → ignition risk",
+                "learn_0": "Reaction heat can ignite nearby flammable solvents",
+                "learn_1": "Hydrogen gas produced is highly flammable",
+                "learn_2": "Maintain strict separation between these classes"
+            },
+            "oxidizer:water_reactive": {
+                "reason": "Water reactives + oxidizers → fire/explosion risk",
+                "learn_0": "Oxidizers can accelerate reactions with water-reactive materials",
+                "learn_1": "Heat generated can ignite flammable byproducts",
+                "learn_2": "Keep water-reactive materials completely isolated"
+            }
+        },
+        "rule": {
+            "acid:base": "Acids and bases react violently",
+            "flammable:oxidizer": "Oxidizers and flammables don't mix",
+            "acid:toxic": "Cyanides + acids → HCN gas risk",
+            "acid:water_reactive": "Water-reactive materials need dry isolation",
+            "base:water_reactive": "Water-reactive materials need dry isolation",
+            "flammable:water_reactive": "Isolate water-reactive from organics",
+            "oxidizer:water_reactive": "Isolate water-reactive from oxidizers",
+            "explosive:flammable": "Never store explosives with flammables",
+            "explosive:oxidizer": "Never store explosives with oxidizers",
+            "oxidizer:toxic": "Separate oxidizers from toxics"
+        }
+    },
+    "learning_centre": {
+        "title": "Learning Centre",
+        "subtitle": "Master laboratory safety, GHS symbols, and equipment protocols.",
+        "tabs": {
+            "labels": "GHS Labels & Symbols",
+            "sds": "SDS Decoder",
+            "ramp": "RAMP Framework",
+            "rules": "Safety Rules",
+            "equipment": "Equipment Guide",
+            "storage": "Storage Guide",
+            "game": "Storage Challenge"
+        },
+        "sds": {
+            "title": "SDS Decoder",
+            "subtitle": "Safety Data Sheets can be overwhelming. Click on the sections below to understand what they mean and why they matter to your safety.",
+            "section_label": "Section Analysis",
+            "what_is_it": "What is it?",
+            "look_for": "Key Information to Look For",
+            "why_important": "Why is this important?",
+            "cat_prevention": "Prevention & Safety (Read First)",
+            "cat_emergency": "Emergency Response",
+            "cat_technical": "Technical Data",
+            "sections": {
+                "1": {
+                    "title": "Identification",
+                    "description": "Identifies the chemical as well as the recommended uses. It also provides the essential contact information of the supplier.",
+                    "checklist": [
+                        "Product Identifier (Name)",
+                        "Recommended use",
+                        "Supplier Contact Info",
+                        "Emergency Phone Number"
+                    ],
+                    "importance": "Crucial for identifying exactly what you are working with and who to call in an emergency.",
+                    "example": "If you spill a mystery chemical, this section confirms if it is 'Sulfuric Acid' or just 'Water'.",
+                    "red_flag": "Check the 'Emergency Phone Number' - is it 24/7?"
+                },
+                "2": {
+                    "title": "Hazard Identification",
+                    "description": "The most important section for safety. It identifies the hazards of the chemical and the appropriate warning information.",
+                    "checklist": [
+                        "GHS Pictograms",
+                        "Signal Word (Danger vs Warning)",
+                        "Hazard Statements",
+                        "Precautionary Statements"
+                    ],
+                    "importance": "If you only read one section, read this one. It tells you how the chemical can hurt you.",
+                    "example": "A 'Skull and Crossbones' means it is acutely toxic (deadly). A 'Flame' means it catches fire easily.",
+                    "red_flag": "Watch out for 'Danger' (High Risk) vs 'Warning' (Moderate Risk)."
+                },
+                "3": {
+                    "title": "Composition / Ingredients",
+                    "description": "Identifies the ingredient(s) contained in the product, including impurities and stabilizing additives.",
+                    "checklist": [
+                        "Chemical Name",
+                        "Common Name/Synonyms",
+                        "CAS Number",
+                        "Concentration (%)"
+                    ],
+                    "importance": "Helps you know exactly what is in the mixture, which is vital for verifying compatibility.",
+                    "example": "A cleaner might be listed as 'Aqua' (Safe) but contain 5% 'Ammonia' (Hazardous).",
+                    "red_flag": "Look for 'Trade Secret' masking toxic ingredients."
+                },
+                "4": {
+                    "title": "First-Aid Measures",
+                    "description": "Describes the initial care that should be given by untrained responders to an individual who has been exposed to the chemical.",
+                    "checklist": [
+                        "Inhalation response",
+                        "Skin contact response",
+                        "Eye contact response",
+                        "Ingestion response"
+                    ],
+                    "importance": "Seconds count during an accident. Know this section BEFORE you start working.",
+                    "example": "For Acid Burns: Flush with water for 15 minutes. Do NOT apply neutralizing agents (vinegar/baking soda) unless specified.",
+                    "red_flag": "Check if vomiting should be induced—usually the answer is NO for corrosive chemicals."
+                },
+                "5": {
+                    "title": "Fire-Fighting Measures",
+                    "description": "Provides recommendations for fighting a fire caused by the chemical.",
+                    "checklist": [
+                        "Suitable extinguishing media",
+                        "Unsuitable extinguishing media",
+                        "Specific hazards from fire"
+                    ],
+                    "importance": "Using the wrong extinguisher (e.g., water on sodium) can make a fire much worse.",
+                    "example": "For Magnesium fires, you need a Class D extinguisher. Water will cause an explosion.",
+                    "red_flag": "Look for 'Unsuitable Extinguishing Media'—this saves lives."
+                },
+                "6": {
+                    "title": "Accidental Release Measures",
+                    "description": "Provides recommendations on the appropriate response to spills, leaks, or releases, including containment and cleanup practices.",
+                    "checklist": [
+                        "Personal precautions (PPE)",
+                        "Environmental precautions",
+                        "Methods for containment",
+                        "Cleanup procedures"
+                    ],
+                    "importance": "Tells you how to safely clean up a spill without endangering yourself or the environment.",
+                    "example": "For Mercury spills, do NOT use a vacuum cleaner (it vaporizes the toxic metal). Use a specific mercury spill kit.",
+                    "red_flag": "Check if the spill requires evacuation (e.g., large Chlorine release)."
+                },
+                "7": {
+                    "title": "Handling and Storage",
+                    "description": "Provides guidance on the safe handling practices and conditions for safe storage of chemicals.",
+                    "checklist": [
+                        "Precautions for safe handling",
+                        "Conditions for safe storage",
+                        "Incompatibilities"
+                    ],
+                    "importance": "Prevent accidents by storing chemicals correctly (e.g., keeping flammables away from oxidizers).",
+                    "example": "Store Nitric Acid separate from Acetic Acid. If they mix, they can create heat and toxic fumes.",
+                    "red_flag": "Look for 'Keep away from heat/sparks/open flames'."
+                },
+                "8": {
+                    "title": "Exposure Controls / PPE",
+                    "description": "Indicates the exposure limits, engineering controls, and personal protective equipment (PPE) measures that can be used to minimize worker exposure.",
+                    "checklist": [
+                        "OSHA Permissible Exposure Limits (PELs)",
+                        "Engineering Controls (Fume Hood)",
+                        "Individual protection measures (Gloves, Goggles)"
+                    ],
+                    "importance": "Tells you specifically what gear to wear to stay safe.",
+                    "example": "Nitric Acid penetrates Latex gloves in seconds. This section will recommend Nitrile or Neoprene instead.",
+                    "red_flag": "If it says 'Respiratory Protection Required', you probably need a fume hood."
+                },
+                "9": {
+                    "title": "Physical & Chemical Properties",
+                    "description": "Identifies physical and chemical properties associated with the substance or mixture.",
+                    "checklist": [
+                        "Appearance (physical state, color)",
+                        "Odor",
+                        "pH",
+                        "Flash point",
+                        "Solubility",
+                        "Viscosity"
+                    ],
+                    "importance": "Helps in identifying the chemical and understanding its behavior.",
+                    "example": "Flash Point < 20°C means it is highly flammable (like Gasoline). pH < 2 means it is strongly corrosive.",
+                    "red_flag": "Check the 'Vapor Density'. If > 1, vapors sink and pool on the floor."
+                },
+                "10": {
+                    "title": "Stability and Reactivity",
+                    "description": "Describes the reactivity hazards of the chemical and the chemical stability information.",
+                    "checklist": [
+                        "Reactivity",
+                        "Chemical stability",
+                        "Conditions to avoid",
+                        "Incompatible materials",
+                        "Hazardous decomposition products"
+                    ],
+                    "importance": "Critical for knowing what NOT to mix this chemical with.",
+                    "example": "Sodium Metal reacts violently with water to produce hydrogen gas (explosive).",
+                    "red_flag": "Look for 'Shock Sensitive' (e.g. Picric Acid) - do not touch old bottles!"
+                },
+                "11": {
+                    "title": "Toxicological Information",
+                    "description": "Identifies toxicological and health effects information or indicates that such data are not available.",
+                    "checklist": [
+                        "Likely routes of exposure",
+                        "Symptoms related to toxic characteristics",
+                        "Delayed and immediate effects",
+                        "Carcinogenicity"
+                    ],
+                    "importance": "Details the long-term and short-term health risks.",
+                    "example": "Benzene is a known Carcinogen (causes cancer). Methanol causes blindness if ingested.",
+                    "red_flag": "Look for 'Teratogen' (harms unborn child) or 'Mutagen' (genetic defects)."
+                },
+                "12": {
+                    "title": "Ecological Information",
+                    "description": "Provides information to evaluate the environmental impact of the chemical if it were released to the environment.",
+                    "checklist": [
+                        "Ecotoxicity",
+                        "Persistence and degradability",
+                        "Bioaccumulative potential",
+                        "Mobility in soil"
+                    ],
+                    "importance": "Important for environmental protection and disposal planning.",
+                    "example": "DDT is highly bioaccumulative—it stays in the food chain for years.",
+                    "red_flag": "Check for 'Very toxic to aquatic life'—do not wash down the sink."
+                },
+                "13": {
+                    "title": "Disposal Considerations",
+                    "description": "Provides guidance on proper disposal practices, recycling or reclamation of the chemical or its container, and safe handling practices.",
+                    "checklist": [
+                        "Description of waste residues",
+                        "Safe handling and methods of disposal",
+                        "Disposal of contaminated packaging"
+                    ],
+                    "importance": "Ensures you don't pour dangerous chemicals down the drain illegally.",
+                    "example": "Acetone waste must be collected in a Solvent Drum, not poured down the sink.",
+                    "red_flag": "Never mix incompatible waste streams (e.g., Oxidizers with Solvents) in the same disposal container."
+                },
+                "14": {
+                    "title": "Transport Information",
+                    "description": "Provides guidance on classification information for shipping and transporting of hazardous chemical by road, air, rail, or sea.",
+                    "checklist": [
+                        "UN Number",
+                        "UN Proper Shipping Name",
+                        "Transport Hazard Class(es)",
+                        "Packing Group"
+                    ],
+                    "importance": "Vital for shipping and receiving departments.",
+                    "example": "UN1090 is Acetone. Class 3 means Flammable Liquid.",
+                    "red_flag": "Packing Group I is high danger; Group III is low danger."
+                },
+                "15": {
+                    "title": "Regulatory Information",
+                    "description": "Identifies the safety, health, and environmental regulations specific for the product that is not indicated anywhere else on the SDS.",
+                    "checklist": [
+                        "Safety regulations",
+                        "Health regulations",
+                        "Environmental regulations"
+                    ],
+                    "importance": "Ensures compliance with local and national laws.",
+                    "example": "Lists if a chemical is a 'Controlled Substance' (DEA) or on the 'TSCA Inventory'.",
+                    "red_flag": "Check for specific state warnings like 'Prop 65' (California) for cancer/reproductive harm."
+                },
+                "16": {
+                    "title": "Other Information",
+                    "description": "Indicates when the SDS was prepared or when the last known revision was made.",
+                    "checklist": [
+                        "Date of preparation",
+                        "Date of last revision"
+                    ],
+                    "importance": "Checks if you are looking at the most current information.",
+                    "example": "Use this section to tell if you are reading an outdated SDS from 1995.",
+                    "red_flag": "If the revision date is > 3 years old, request a new one from the supplier."
+                }
+            }
+        },
+        "ramp": {
+            "title": "The RAMP Safety Framework",
+            "description": "The American Chemical Society (ACS) recommends the RAMP concept as a core structure for laboratory safety. Click on each letter below to understand the four principles.",
+            "checklist_title": "Key Actions Checklist",
+            "examples_title": "Real World Examples",
+            "steps_title": "RAMP Steps",
+            "step_label": "Step",
+            "quick_guidance": "Quick guidance",
+            "show_details": "Show details",
+            "hide_details": "Hide details",
+            "checklist": {
+                "add_notes": "Add notes",
+                "edit_notes": "Edit notes",
+                "hide_notes": "Hide notes",
+                "observation_label": "Observation / Hazard",
+                "risk_label": "Risk notes",
+                "control_label": "Controls / Mitigations",
+                "observation_placeholder": "What did you observe or identify?",
+                "risk_placeholder": "Describe the risk and severity.",
+                "control_placeholder": "List the controls or mitigations."
+            },
+            "next_action_label": "What you'll do next",
+            "mistake_label": "Common mistake",
+            "why_label": "Why it matters",
+            "reference_label": "Reference:",
+            "reference": "OSHA Hazard Communication (29 CFR 1910.1200) + NFPA 45/704 guidance",
+            "checklist_progress": "{{completed}}/{{total}} complete",
+            "generator": {
+                "title": "RAMP Assessment Generator",
+                "subtitle": "Draft your safety plan below and download it as a PDF.",
+                "project_title": "Experiment / Project Title",
+                "project_placeholder": "e.g. Synthesis of Aspirin",
+                "autofill": "Auto-fill from checklist",
+                "autofill_label": "Auto-filled from checklist",
+                "completeness": "Completeness",
+                "missing": "Missing",
+                "start": "Start Assessment",
+                "hide": "Hide Assessment",
+                "additional_notes": "Additional notes",
+                "empty_guided": "No guided notes yet. Fill checklist items to generate this section.",
+                "placeholders": {
+                    "recognize": "List key hazards, SDS items, equipment issues, and physical risks.",
+                    "assess": "Rank risks by likelihood and severity; note worst-case outcomes.",
+                    "minimize": "List controls (substitution, engineering, procedures, PPE).",
+                    "prepare": "Note emergency equipment, contacts, and spill response steps."
+                },
+                "download": "Download Assessment PDF"
+            },
+            "steps": {
+                "recognize": {
+                    "title": "Recognize Hazards",
+                    "short": "Identify potentially unsafe conditions.",
+                    "description": "The first step is to identify hazards in your experiment. Hazards are the intrinsic properties of a chemical or situation that can cause harm.",
+                    "next_action": "Scan labels and SDS first, then list the hazards before setup.",
+                    "mistake": "Assuming a familiar chemical is low hazard without checking the SDS.",
+                    "why": "Unrecognized hazards lead to uncontrolled exposure and incidents.",
+                    "checklist": [
+                        "Read chemical labels and GHS symbols.",
+                        "Consult Safety Data Sheets (SDS) for every chemical.",
+                        "Check equipment for defects (frayed wires, cracks).",
+                        "Identify reaction byproducts and their hazards.",
+                        "Recognize physical hazards like sharps, heat, or trip hazards."
+                    ],
+                    "examples": [
+                        "Noticing a bottle of ether has formed crystals (potential peroxides).",
+                        "Identifying that a reaction is highly exothermic (releases heat).",
+                        "Realizing a solvent is extremely flammable and unstable.",
+                        "Spotting a frayed cord on a hot plate."
+                    ]
+                },
+                "assess": {
+                    "title": "Assess Risks",
+                    "short": "Evaluate the likelihood and severity of harm.",
+                    "description": "Risk is the probability that a hazard will actually cause harm. High hazard does not always mean high risk if exposure is controlled.",
+                    "next_action": "Rate each hazard by likelihood and severity, then prioritize the top risks.",
+                    "mistake": "Only thinking about worst-case outcomes without likelihood.",
+                    "why": "Good prioritization directs controls to the highest-impact risks.",
+                    "checklist": [
+                        "How toxic or reactive are the chemicals?",
+                        "What is the scale of the experiment? (Larger = Higher Risk)",
+                        "What could go wrong? (Spills, runaway reactions)",
+                        "What is the worst-case scenario?",
+                        "Are you working alone? (Increases risk)"
+                    ],
+                    "examples": [
+                        "Determining that ether peroxides are shock-sensitive and deadly (High Severity/High Risk).",
+                        "Calculating that the reaction temperature could exceed the solvent boiling point.",
+                        "Assessing that a spill of 1L acid is much worse than 1mL."
+                    ]
+                },
+                "minimize": {
+                    "title": "Minimize Risks",
+                    "short": "Implement controls to reduce risk.",
+                    "description": "Use the 'Hierarchy of Controls' to lower the risk to an acceptable level before starting work.",
+                    "next_action": "Select controls in order: eliminate, substitute, engineer, procedural, PPE.",
+                    "mistake": "Relying only on PPE instead of higher-level controls.",
+                    "why": "Upstream controls reduce risk at the source, not just the symptoms.",
+                    "checklist": [
+                        "Substitution: Can you use a safer chemical?",
+                        "Engineering: Use a fume hood or splash shield.",
+                        "Procedures: Follow written SOPs and scale down quantities.",
+                        "PPE: Wear goggles, gloves, and lab coats.",
+                        "Housekeeping: Keep your workspace uncluttered."
+                    ],
+                    "examples": [
+                        "Testing for peroxides before moving the ether bottle.",
+                        "Using an ice bath to continually cool the exothermic reaction.",
+                        "Working inside a fume hood with the sash down.",
+                        "Substituting Benzene with Toluene where possible."
+                    ]
+                },
+                "prepare": {
+                    "title": "Prepare for Emergencies",
+                    "short": "Be ready to respond to accidents.",
+                    "description": "Even with good planning, accidents happen. Knowing exactly what to do saves seconds that can save lives.",
+                    "next_action": "Confirm emergency equipment, contacts, and spill kits before starting.",
+                    "mistake": "Not rehearsing where exits, showers, and shutoffs are located.",
+                    "why": "Preparation reduces injury severity and speeds response.",
+                    "checklist": [
+                        "Locate the nearest eyewash, shower, and fire extinguisher.",
+                        "Know the spill cleanup procedure for your chemicals.",
+                        "Have a clear exit path.",
+                        "Know who to call (Campus Security / 911).",
+                        "Review basic first aid for chemical splashes/burns."
+                    ],
+                    "examples": [
+                        "Ensuring a Class B fire extinguisher is within 10 feet.",
+                        "Notifying colleagues that you are performing a hazardous step.",
+                        "Having a spill kit ready specifically for acids.",
+                        "Saving the poison control number in your phone."
+                    ]
+                }
+            }
+        },
+        "storage": {
+            "title": "Interactive Storage Guide",
+            "subtitle": "Click on any hazard symbol to see compatibility rules and storage recommendations.",
+            "compatible": "Compatible",
+            "incompatible": "Incompatible",
+            "selected_class": "Selected Hazard Class",
+            "compatibility_matrix": "Compatibility Matrix",
+            "legend": {
+                "safe": "Safe to store together",
+                "unsafe": "Do not store together (Risk of fire/explosion)",
+                "caution": "Check Specific SDS"
+            },
+            "tips": {
+                "GHS01": "Store in a dedicated explosives magazine. Keep cool, dry, and away from all other chemicals.",
+                "GHS02": "Store in a dedicated Flammables Cabinet. Keep away from oxidizers and ignition sources.",
+                "GHS03": "Store away from flammables and combustibles. Keep in a cool, non-wooden cabinet.",
+                "GHS04": "Secure cylinders upright with chains. Store in a well-ventilated area away from heat.",
+                "GHS05": "Store in a Corrosives Cabinet. Segregate acids from bases within the cabinet.",
+                "GHS06": "Store in a locked, ventilated cabinet. Strict access control required.",
+                "GHS07": "Store with compatible chemicals in a cool, dry place.",
+                "GHS08": "Store in a designated area. Use secondary containment if liquid.",
+                "GHS09": "Store with general chemicals, ensuring secondary containment to prevent drain access."
+            }
+        },
+        "rules": {
+            "attire": {
+                "title": "Proper Attire",
+                "description": "Always wear closed-toe shoes and long pants. Tie back long hair and avoid loose clothing."
+            },
+            "food": {
+                "title": "No Food or Drink",
+                "description": "Never eat, drink, or chew gum in the laboratory to avoid ingestion of hazardous chemicals."
+            },
+            "ppe": {
+                "title": "PPE is Mandatory",
+                "description": "Wear safety goggles and lab coats at all times while working with chemicals."
+            },
+            "exits": {
+                "title": "Know Emergency Exits",
+                "description": "Locate the nearest fire exits, eyewash stations, and fire extinguishers before starting work."
+            },
+            "emergency": {
+                "title": "In Case of Emergency",
+                "content": "Call Campus Security at 555-0199 or dial 911 immediately. Report all spills and injuries to the lab supervisor, no matter how minor."
+            }
+        },
+        "equipment": {
+            "function": "Function",
+            "tip": "Pro Tip",
+            "goggles": {
+                "name": "Safety Goggles",
+                "use": "Protects eyes from chemical splashes, fumes, and debris.",
+                "tip": "Adjust the strap for a snug fit. Do not touch your eyes while wearing gloves."
+            },
+            "coat": {
+                "name": "Lab Coat",
+                "use": "Protects skin and clothing from spills and splashes.",
+                "tip": "Snap all buttons closed. Remove immediately if contaminated."
+            },
+            "gloves": {
+                "name": "Nitrile Gloves",
+                "use": "Protects hands from chemical contact.",
+                "tip": "Check for punctures before use. Change immediately if splashed."
+            },
+            "hood": {
+                "name": "Fume Hood",
+                "use": "Ventilates hazardous fumes and vapors.",
+                "tip": "Keep the sash at the proper level. Work at least 6 inches inside the hood."
+            }
+        },
+        "ghs_modal": {
+            "meaning": "Meaning & Hazards",
+            "precautions": "Safety Precautions",
+            "examples": "Common Examples",
+            "close": "Close Guide"
+        }
+    },
+    "ghs": {
+        "GHS01": {
+            "name": "Explosive",
+            "description": "Unstable explosives, self-reactive substances, and organic peroxides.",
+            "details": "This symbol warns of substances that can explode, including organic peroxides and highly unstable material at risk of exploding even without air exposure.",
+            "precautions": "Keep away from heat, sparks, open flames, and hot surfaces. No smoking. Wear protective gear/clothing and eye/face protection.",
+            "examples": "Fireworks, Ammunition, TNT, Picric Acid"
+        },
+        "GHS02": {
+            "name": "Flammable",
+            "description": "Flammable gases, aerosols, liquids, and solids; self-reactive substances.",
+            "details": "Indicates substances that will ignite and continue to burn in air if exposed to a source of ignition. Also includes self-heating substances and self-reactive substances.",
+            "precautions": "Keep container tightly closed. Store in a well-ventilated place. Keep cool. Ground/bond container and receiving equipment.",
+            "examples": "Acetone, Ethanol, Methanol, Gasoline, Aerosols"
+        },
+        "GHS03": {
+            "name": "Oxidizing",
+            "description": "Oxidizing gases, liquids, and solids which may cause or intensify fire.",
+            "details": "Oxidizers can cause or contribute to the combustion of other material. They release oxygen and can cause fireless explosions.",
+            "precautions": "Keep away from clothing and other combustible materials. Wear fire/flame resistant/retardant clothing.",
+            "examples": "Bleach, Oxygen, Hydrogen Peroxide, Nitric Acid, Potassium Permanganate"
+        },
+        "GHS04": {
+            "name": "Compressed Gas",
+            "description": "Gases under pressure, liquified gases, dissolved gases.",
+            "details": "Contains gas under pressure; may explode if heated. Also includes retained refrigerated liquefied gas.",
+            "precautions": "Protect from sunlight. Store in a well-ventilated place. Use only outdoors or in a well-ventilated area.",
+            "examples": "Liquid Nitrogen, Propane Tanks, Oxygen Cylinders, Carbon Dioxide"
+        },
+        "GHS05": {
+            "name": "Corrosive",
+            "description": "Substances causing skin corrosion, eye damage, or corrosion to metals.",
+            "details": "These substances can attack and destroy metals and causes irreversible damage to human skin and eyes upon contact.",
+            "precautions": "Do not breathe dusts or mists. Wear protective gloves/protective clothing/eye protection/face protection. Wash thoroughly after handling.",
+            "examples": "Hydrochloric Acid, Sulfuric Acid, Drain Cleaners, Sodium Hydroxide"
+        },
+        "GHS06": {
+            "name": "Toxic",
+            "description": "Acute toxicity (fatal or toxic) via ingestion, skin contact, or inhalation.",
+            "details": "Indicates substances where extremely low lethal doses are required to cause death or serious health damage.",
+            "precautions": "Do not breathe dust/fume/gas/mist/vapours/spray. Use only outdoors or in a well-ventilated area. Wear respiratory protection.",
+            "examples": "Cyanide, Arsenic, Methanol, Carbon Monoxide"
+        },
+        "GHS07": {
+            "name": "Irritant / Harmful",
+            "description": "Skin/eye irritation, skin sensitization, narcotic effects, respiratory irritation.",
+            "details": "Used for less severe health hazards such as skin irritants, sensitizers, or substances causing narcotic effects like drowsiness.",
+            "precautions": "Avoid breathing dust/fume/gas/mist/vapours/spray. Use only outdoors or in a well-ventilated area. Washing hands thoroughly after handling.",
+            "examples": "Detergents, Acetone Fumes, Isopropyl Alcohol, Dilute Acids"
+        },
+        "GHS08": {
+            "name": "Health Hazard",
+            "description": "Carcinogenicity, mutagenicity, reproductive toxicity, respiratory sensitization.",
+            "details": "Indicates serious long term health effects such as cancer (carcinogenicity), genetic defects (mutagenicity), or respiratory sensitization.",
+            "precautions": "Obtain special instructions before use. Do not handle until all safety precautions have been read and understood. Wear personal protective equipment.",
+            "examples": "Formaldehyde, Asbestos, Lead, Benzene, Mercury"
+        },
+        "GHS09": {
+            "name": "Environmental Hazard",
+            "description": "Hazardous to the aquatic environment (acute or chronic).",
+            "details": "These substances are toxic to aquatic organisms and may cause long-lasting adverse effects in the aquatic environment.",
+            "precautions": "Avoid release to the environment. Collect spillage. Dispose of contents/container in accordance with local regulations.",
+            "examples": "Pesticides, Biocides, Mercury, Petrol, Turpentine"
+        }
+    },
+    "common": {
+        "cancel": "Cancel",
+        "create": "Create",
+        "save": "Save",
+        "edit": "Edit",
+        "delete": "Delete",
+        "previous": "Previous",
+        "next": "Next",
+        "confirm_delete": "Are you sure you want to delete \"{{name}}\"?",
+        "error_occurred": "An error occurred",
+        "add": "Add Item",
+        "select": "Select",
+        "stock": "In Stock",
+        "remove": "Remove",
+        "view_media": "View Media",
+        "upload_media": "Upload Media (Img/Vid)"
+    },
+    "actions": {
+        "view_details": "View Details",
+        "edit": "Edit Item",
+        "remove": "Remove"
+    },
+    "roles": {
+        "master_admin": "Master Admin",
+        "admin": "Admin",
+        "director": "School Director",
+        "teacher": "Science Teacher",
+        "lab_tech": "Lab Technician",
+        "student": "Student",
+        "technician": "Lab Technician"
+    },
+    "auth": {
+        "welcome_back": "Welcome Back",
+        "sign_in_subtitle": "Sign in to Ambar",
+        "username_label": "Username",
+        "password_label": "Password",
+        "username_placeholder": "Enter your username",
+        "password_placeholder": "Enter your password",
+        "sign_in_button": "Sign In to LIMS",
+        "sign_up_button": "Create Account",
+        "create_account": "Create Account",
+        "sign_up_subtitle": "Register to start managing your lab",
+        "fullname_label": "Full Name",
+        "have_account": "Already have an account? Sign In",
+        "need_account": "Don't have an account? Sign Up",
+        "email_label": "Email",
+        "email_placeholder": "name@example.com",
+        "demo_hint": "Demo: enter any credentials for local mode",
+        "copyright": "© {{year}} Ambar Inc."
+    }
+}

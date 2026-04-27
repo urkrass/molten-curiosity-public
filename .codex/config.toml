@@ -1,0 +1,76 @@
+# Project-local Codex configuration for molten-curiosity.
+# This file is intentionally small and contains no credentials.
+# Do not move these settings into ~/.codex; keep repo policy local and reviewable.
+
+# Conservative defaults for future Codex sessions in this repository.
+# These do not override the current app-managed session permissions.
+sandbox_mode = "workspace-write"
+approval_policy = "on-request"
+
+[sandbox_workspace_write]
+# Local MCP tools should not need network access. Browser or docs tooling can be
+# enabled explicitly by the coordinator when a task requires it.
+network_access = false
+
+# Agent definitions live in .codex/agents/*.toml.
+# Some Codex builds auto-discover project-local agent files. If yours does not,
+# paste the relevant agent file into a subagent prompt manually.
+#
+# Placeholder for Codex builds that support subagent discovery settings:
+# [subagents]
+# definitions_dir = ".codex/agents"
+# default_sandbox_mode = "read-only"
+
+[mcp_servers.ambar-map-mcp]
+command = "node"
+args = ["mcp/ambar-map-mcp/server.mjs"]
+startup_timeout_sec = 10
+tool_timeout_sec = 30
+# Active, read-only fallback project map. Prefer graph-context-mcp first when
+# graph.db is present. Allowed tools are enforced by the server:
+# get_feature_map, trace_workflow, list_domain_boundaries, find_policy_leaks,
+# list_test_commands, list_repo_scripts.
+
+[mcp_servers.graph-context-mcp]
+command = "node"
+args = ["mcp/graph-context-mcp/server.mjs"]
+startup_timeout_sec = 10
+tool_timeout_sec = 30
+# Active, read-only graph adapter over existing GitNexus/code-review-graph/
+# CodeGraph artifacts. It does not regenerate graphs or mutate files.
+# Allowed tools are enforced by the server:
+# graph_status, list_graph_sources, get_feature_subgraph, trace_symbol,
+# trace_file, get_blast_radius, suggest_test_targets,
+# find_architecture_hotspots, find_policy_leaks, export_context_packet.
+
+[mcp_servers.workflow-test-mcp]
+command = "node"
+args = ["mcp/workflow-test-mcp/server.mjs"]
+startup_timeout_sec = 10
+tool_timeout_sec = 120
+# Active, controlled local test wrapper. It never accepts arbitrary shell.
+# Test-running tools are guarded by the server and return "skipped" unless
+# MCP_ALLOW_TEST_RUNS=1 and MCP_TEST_TARGET=local are set after confirming the
+# repo .env points only at local test resources.
+# Allowed tools are enforced by the server:
+# list_available_test_commands, run_smoke_tests, run_ui_tests_if_available,
+# run_domain_tests_if_available.
+
+[mcp_servers.db-guard-mcp]
+command = "node"
+args = ["mcp/db-guard-mcp/server.mjs"]
+startup_timeout_sec = 10
+tool_timeout_sec = 30
+# Active, read-only. No live database access and no production/staging access.
+# Allowed tools are enforced by the server:
+# list_migrations, inspect_migration_files, find_rls_policies, find_rpc_usage,
+# find_repository_db_calls.
+
+# Placeholder for future external documentation MCP servers.
+# Keep them disabled until configured without secrets and with tool allowlists.
+#
+# [mcp_servers.docs-reference]
+# command = "node"
+# args = ["path/to/docs-mcp/server.mjs"]
+# startup_timeout_sec = 10
+# tool_timeout_sec = 30

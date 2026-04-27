@@ -1,0 +1,1 @@
+-- Restore consume-to-waste RPC split into one-statement migrations for local Supabase replay compatibility.

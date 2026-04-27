@@ -1,0 +1,39 @@
+name: Synthetic Checks
+
+on:
+  schedule:
+    - cron: "0 * * * *"
+  workflow_dispatch:
+
+jobs:
+  synthetic:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24.13.0
+          cache: npm
+      - name: Align npm and log install metadata
+        run: |
+          node -v
+          npm -v
+          node -p "require('./package.json').version"
+          node -p "require('./package-lock.json').packages[''].version"
+          node -p "require('./package-lock.json').lockfileVersion"
+          npm i -g npm@11.6.2
+          npm -v
+      - name: Install dependencies
+        run: |
+          npm ci || {
+            cat ~/.npm/_logs/*-debug-0.log
+            exit 1
+          }
+      - name: Run synthetic checks
+        env:
+          VITE_SUPABASE_URL: ${{ secrets.VITE_SUPABASE_URL }}
+          VITE_SUPABASE_ANON_KEY: ${{ secrets.VITE_SUPABASE_ANON_KEY }}
+          SYNTHETIC_USER_EMAIL: ${{ secrets.SYNTHETIC_USER_EMAIL }}
+          SYNTHETIC_USER_PASSWORD: ${{ secrets.SYNTHETIC_USER_PASSWORD }}
+          VITE_APP_ENV: ${{ secrets.VITE_APP_ENV }}
+        run: node scripts/runSyntheticChecks.js

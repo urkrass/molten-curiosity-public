@@ -1,0 +1,147 @@
+# =========================
+# Secrets / environment
+# =========================
+.env
+.env.*
+!.env.example
+!.env.template
+
+# Private keys / certs
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+
+# =========================
+# Logs
+# =========================
+*.log
+logs/
+log/
+
+# =========================
+# OS junk
+# =========================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# Linux
+*~
+.nfs*
+
+# =========================
+# IDEs / editors
+# =========================
+.vscode/
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+*.iml
+*.swp
+*.swo
+*.swn
+
+# =========================
+# Node / JS / TS
+# =========================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnpm-store/
+.npm/
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/sdks
+!.yarn/versions
+.pnp.*
+.eslintcache
+.cache/
+coverage/
+test-results/
+playwright-report/
+.playwright-cli/
+.playwright-mcp/
+output/
+
+# Build outputs
+dist/
+build/
+out/
+.next/
+.nuxt/
+.svelte-kit/
+.vercel/
+.turbo/
+.parcel-cache/
+
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.tox/
+pip-wheel-metadata/
+*.egg-info/
+.eggs/
+wheelhouse/
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# =========================
+# Databases / local state
+# =========================
+*.sqlite
+*.sqlite3
+*.db
+supabase/.temp/
+receiving-audit.html
+obsidian-vault/
+.claude/
+.gate/
+
+# =========================
+# Temp
+# =========================
+tmp/
+temp/
+*.tmp
+*.bak
+.gitnexus/
+# Added by code-review-graph
+.code-review-graph/
+docs/architecture/graphs/
+
+
+tools/supabase.exe
+tools/supabase_windows_amd64.tar.gz

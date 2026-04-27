@@ -1,0 +1,76 @@
+{
+  "critical": {
+    "title": "Critical Lab Flows",
+    "description": "Run the highest-signal automated checks for the app's core operational flows.",
+    "tags": ["critical", "pipeline"],
+    "commands": [
+      "npx vitest run tests/receivingRepo.test.js",
+      "npx vitest run tests/receivingWorkspaceModel.test.js",
+      "npx vitest run tests/receivingComponents.test.jsx",
+      "npx vitest run tests/receivingWorkflowMachine.test.js",
+      "npx vitest run tests/receivingShipmentWorkbook.test.js",
+      "npx vitest run tests/materialsChain.test.js",
+      "npx vitest run tests/workspaceNavigation.test.js",
+      "npx vitest run tests/wasteAreaState.test.js",
+      "npx vitest run tests/wasteDashboardState.test.js",
+      "npm run build"
+    ],
+    "manualChecks": [
+      "Open a draft receiving shipment and confirm the first screen asks exactly one question.",
+      "Complete one item and confirm the flow lands on the Item added checkpoint instead of restarting the same item.",
+      "Open the queue and confirm the list is the dominant surface, without a competing summary panel."
+    ]
+  },
+  "receiving": {
+    "title": "Receiving Flow",
+    "description": "Verify the current one-question receiving workflow, queue, save path, and review/finish screens.",
+    "tags": ["receiving", "workflow", "critical"],
+    "commands": [
+      "npx vitest run tests/receivingRepo.test.js",
+      "npx vitest run tests/receivingWorkspaceModel.test.js",
+      "npx vitest run tests/receivingComponents.test.jsx",
+      "npx vitest run tests/receivingWorkflowMachine.test.js",
+      "npx vitest run tests/receivingShipmentWorkbook.test.js"
+    ],
+    "manualChecks": [
+      "Create or open a draft shipment and confirm shipment setup only asks vendor, received time, and department in the main path.",
+      "Add a temporary item from the item search prompt and confirm the flow does not require a separate temporary-item panel.",
+      "Save an item and confirm the next screen is Item added, with Add next item as the main action and Review shipment secondary."
+    ]
+  },
+  "inventory": {
+    "title": "Inventory Core",
+    "description": "Check inventory state logic, item chain behavior, and navigation stability.",
+    "tags": ["inventory", "state"],
+    "commands": [
+      "npx vitest run tests/materialsChain.test.js tests/workspaceNavigation.test.js"
+    ],
+    "manualChecks": [
+      "Open the inventory list and confirm the dominant action is obvious in under three seconds.",
+      "Create or edit one item and confirm the page does not expose unrelated advanced controls by default."
+    ]
+  },
+  "waste": {
+    "title": "Waste Process",
+    "description": "Check waste dashboard and waste area state behavior.",
+    "tags": ["waste", "process"],
+    "commands": [
+      "npx vitest run tests/wasteAreaState.test.js tests/wasteDashboardState.test.js"
+    ],
+    "manualChecks": [
+      "Open waste entry and confirm the form asks only the information needed to log waste now.",
+      "Confirm container selection and quantity entry remain easy to parse without dense status furniture."
+    ]
+  },
+  "smoke-e2e": {
+    "title": "Playwright Smoke",
+    "description": "Run the end-to-end smoke script against a local app instance.",
+    "tags": ["e2e", "smoke"],
+    "commands": [
+      "npx playwright test tests/e2e/smoke.spec.js"
+    ],
+    "manualChecks": [
+      "Review the trace or screenshots for visual regressions after the run if any step retries or fails."
+    ]
+  }
+}

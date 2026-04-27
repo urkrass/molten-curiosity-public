@@ -1,0 +1,2 @@
+
+drop trigger if exists waste_containers_refresh_compatibility_findings on public.waste_containers;
